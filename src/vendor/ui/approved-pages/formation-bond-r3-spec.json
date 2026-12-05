@@ -1,0 +1,112 @@
+{
+  "package": "formation-bond-capacity-r3",
+  "status": "approved",
+  "aux_shift": 422,
+  "page_height": 3158,
+  "cabinet": [
+    720,
+    1280
+  ],
+  "board": {
+    "file": "components/board-current-bonds-empty.png",
+    "base": "/art/approved/formation-bond-capacity-r3/",
+    "native": [
+      640,
+      376
+    ],
+    "box": [
+      40,
+      1308,
+      680,
+      1684
+    ],
+    "title_baseline_local": 70,
+    "body_left_local": 88,
+    "typo_x_page": 128,
+    "max_width": 464,
+    "leading": 30,
+    "paragraph_gap": 12,
+    "first_baseline_local": 118,
+    "text_well_local": [
+      88,
+      80,
+      552,
+      340
+    ]
+  },
+  "hint_typo_x": 128,
+  "hint_baselines": [
+    1993,
+    2021,
+    2049
+  ],
+  "hint_lines": [
+    "先点一个位置，再点下方未上阵的人。",
+    "点已上阵的人，可以改战术。",
+    "超出本关人数上限的位置无法再放入。"
+  ],
+  "help_text": "同门齐上、五行灵宠相邻，或让结契的人与灵宠一起上场。",
+  "tactic_hint_typo_x": 128,
+  "tactic_hint_baselines": [
+    2314,
+    2338
+  ],
+  "tactic_hint_lines": [
+    "排在前面的招式优先施展。",
+    "灵力不足、正在冷却，或治疗条件不符时，才会看下一招。"
+  ],
+  "cabinet_summary_empty": "此阵还没有缘法。",
+  "cabinet_summary_any": "{n} 条，详见下方。",
+  "character_lock": {
+    "simplified_luan": "鸾",
+    "codepoint": "U+9E3E",
+    "do_not_write": "鸞 U+9E1E"
+  },
+  "digit_offset_y": 0,
+  "records": {
+    "bond-board-title": {
+      "x": 244,
+      "baseline_y": 1378,
+      "tracking": 6,
+      "offset_y": 0,
+      "digit_offset_y": 0,
+      "role": "bond-board-title",
+      "size": 28,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ]
+    },
+    "bond-board-body": {
+      "x": 128,
+      "baseline_y": 1426,
+      "tracking": 1,
+      "offset_y": 0,
+      "digit_offset_y": 0,
+      "role": "bond-board-body",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ]
+    }
+  }
+}

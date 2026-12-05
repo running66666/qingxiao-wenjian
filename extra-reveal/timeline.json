@@ -1,0 +1,1682 @@
+{
+  "version": 2,
+  "status": "待审提案，未批准、不是交接、不是实机通过",
+  "canvas": [
+    720,
+    1280
+  ],
+  "fps": 10,
+  "coordinate_format": "pixels; [x,y,width,height], origin top-left",
+  "alpha_encoding": "straight/unassociated RGBA8",
+  "blend": "normal source-over for all PNGs; DO NOT use additive blend",
+  "background_reference": "/workspace/qingxiao-art/ui/review-queue/wenling/pages/wenling-altar-empty.png",
+  "background_is_included_in_frames": false,
+  "render_order": [
+    "existing background",
+    "sequence under",
+    "runtime chosen official spirit-pet card(s)",
+    "sequence over",
+    "runtime UI text"
+  ],
+  "safe_effect_rect": [
+    30,
+    324,
+    660,
+    550
+  ],
+  "anchors": {
+    "incense_tips": [
+      [
+        335,
+        519
+      ],
+      [
+        360,
+        505
+      ],
+      [
+        387,
+        529
+      ]
+    ],
+    "smoke_origin": [
+      360,
+      515
+    ],
+    "mist_origin": [
+      360,
+      759
+    ],
+    "reveal_center": [
+      360,
+      588
+    ]
+  },
+  "runtime_card_single": {
+    "asset": "runtime-selected official 灵宠 card; NO disciple card baked in any frame",
+    "rect": [
+      216,
+      396,
+      288,
+      384
+    ],
+    "aspect_ratio": "3:4",
+    "transform_origin": [
+      0.5,
+      0.5
+    ],
+    "scale_x": "0.012 → 1 over flip window, scale_y = 1, half-turn side reveal, no fake card back",
+    "when_sequence_ends": "keep card visible; transition to existing result page is caller-controlled"
+  },
+  "runtime_cards_ten": {
+    "layout_source": "x columns and 102×136 size match wenling-result-ten-slots.json official_card rects; y is shifted to 368 / 690 (result page is 326 / 630) so the incense burner stays visible between the two rows on the altar. After the reveal, the existing result page keeps its original slots.",
+    "slots": [
+      {
+        "id": "card_01",
+        "rect": [
+          85,
+          368,
+          102,
+          136
+        ]
+      },
+      {
+        "id": "card_02",
+        "rect": [
+          197,
+          368,
+          102,
+          136
+        ]
+      },
+      {
+        "id": "card_03",
+        "rect": [
+          309,
+          368,
+          102,
+          136
+        ]
+      },
+      {
+        "id": "card_04",
+        "rect": [
+          421,
+          368,
+          102,
+          136
+        ]
+      },
+      {
+        "id": "card_05",
+        "rect": [
+          533,
+          368,
+          102,
+          136
+        ]
+      },
+      {
+        "id": "card_06",
+        "rect": [
+          85,
+          690,
+          102,
+          136
+        ]
+      },
+      {
+        "id": "card_07",
+        "rect": [
+          197,
+          690,
+          102,
+          136
+        ]
+      },
+      {
+        "id": "card_08",
+        "rect": [
+          309,
+          690,
+          102,
+          136
+        ]
+      },
+      {
+        "id": "card_09",
+        "rect": [
+          421,
+          690,
+          102,
+          136
+        ]
+      },
+      {
+        "id": "card_10",
+        "rect": [
+          533,
+          690,
+          102,
+          136
+        ]
+      }
+    ],
+    "aspect_ratio": "3:4",
+    "flip": "all ten flip together with the same scale_x 0.012→1, scale_y=1 rule",
+    "mixed_quality_rule": "cloud uses the highest quality in the batch (珍 if any 珍)",
+    "after_reveal": "still enter the existing ten-result page for confirmation; do not treat the altar ten as a new result UI"
+  },
+  "qualities": {
+    "ling": {
+      "duration": 3.2,
+      "fps": 10,
+      "frame_count": 33,
+      "loop": false,
+      "motif": "更疏的青玉单弧，约 6 片玉屑；体积与透明度都比 r1 更轻",
+      "events": [
+        {
+          "time": 0.06,
+          "event": "ignite_incense"
+        },
+        {
+          "time": 0.58,
+          "event": "smoke_and_mist_spread"
+        },
+        {
+          "time": 1.05,
+          "event": "quality_cue_begins"
+        },
+        {
+          "time": 1.53,
+          "event": "quality_readable"
+        },
+        {
+          "time": 1.85,
+          "event": "official_card_turns_from_edge"
+        },
+        {
+          "time": 2.45,
+          "event": "card_fully_open"
+        },
+        {
+          "time": 3.2,
+          "event": "effect_complete_keep_card"
+        }
+      ],
+      "timing_vs_r1": "single-draw cue / flip / flip_end / duration kept identical to r1; only cloud painting, size, opacity, layers and particle count changed",
+      "tracks": {
+        "under": {
+          "z": 10,
+          "blend": "normal",
+          "path_pattern": "layers/sequences/ling/under/%04d.png"
+        },
+        "official_card": {
+          "z": 20,
+          "asset": "runtime",
+          "rect": [
+            216,
+            396,
+            288,
+            384
+          ],
+          "anchor": [
+            360,
+            588
+          ],
+          "visible_before_flip": false,
+          "scale_x_keyframes": [
+            {
+              "time": 0,
+              "value": 0
+            },
+            {
+              "time": 1.85,
+              "value": 0.012
+            },
+            {
+              "time": 2.45,
+              "value": 1
+            },
+            {
+              "time": 3.2,
+              "value": 1
+            }
+          ],
+          "scale_y": 1,
+          "easing_between_flip_and_open": "smoothstep(0,1,u)",
+          "alpha_keyframes": [
+            {
+              "time": 0,
+              "value": 0
+            },
+            {
+              "time": 1.85,
+              "value": 0
+            },
+            {
+              "time": 1.9300000000000002,
+              "value": 1
+            },
+            {
+              "time": 3.2,
+              "value": 1
+            }
+          ]
+        },
+        "over": {
+          "z": 30,
+          "blend": "normal",
+          "path_pattern": "layers/sequences/ling/over/%04d.png"
+        }
+      },
+      "frames": [
+        {
+          "index": 0,
+          "time": 0.0,
+          "under": "layers/sequences/ling/under/0000.png",
+          "over": "layers/sequences/ling/over/0000.png"
+        },
+        {
+          "index": 1,
+          "time": 0.1,
+          "under": "layers/sequences/ling/under/0001.png",
+          "over": "layers/sequences/ling/over/0001.png"
+        },
+        {
+          "index": 2,
+          "time": 0.2,
+          "under": "layers/sequences/ling/under/0002.png",
+          "over": "layers/sequences/ling/over/0002.png"
+        },
+        {
+          "index": 3,
+          "time": 0.3,
+          "under": "layers/sequences/ling/under/0003.png",
+          "over": "layers/sequences/ling/over/0003.png"
+        },
+        {
+          "index": 4,
+          "time": 0.4,
+          "under": "layers/sequences/ling/under/0004.png",
+          "over": "layers/sequences/ling/over/0004.png"
+        },
+        {
+          "index": 5,
+          "time": 0.5,
+          "under": "layers/sequences/ling/under/0005.png",
+          "over": "layers/sequences/ling/over/0005.png"
+        },
+        {
+          "index": 6,
+          "time": 0.6,
+          "under": "layers/sequences/ling/under/0006.png",
+          "over": "layers/sequences/ling/over/0006.png"
+        },
+        {
+          "index": 7,
+          "time": 0.7,
+          "under": "layers/sequences/ling/under/0007.png",
+          "over": "layers/sequences/ling/over/0007.png"
+        },
+        {
+          "index": 8,
+          "time": 0.8,
+          "under": "layers/sequences/ling/under/0008.png",
+          "over": "layers/sequences/ling/over/0008.png"
+        },
+        {
+          "index": 9,
+          "time": 0.9,
+          "under": "layers/sequences/ling/under/0009.png",
+          "over": "layers/sequences/ling/over/0009.png"
+        },
+        {
+          "index": 10,
+          "time": 1.0,
+          "under": "layers/sequences/ling/under/0010.png",
+          "over": "layers/sequences/ling/over/0010.png"
+        },
+        {
+          "index": 11,
+          "time": 1.1,
+          "under": "layers/sequences/ling/under/0011.png",
+          "over": "layers/sequences/ling/over/0011.png"
+        },
+        {
+          "index": 12,
+          "time": 1.2,
+          "under": "layers/sequences/ling/under/0012.png",
+          "over": "layers/sequences/ling/over/0012.png"
+        },
+        {
+          "index": 13,
+          "time": 1.3,
+          "under": "layers/sequences/ling/under/0013.png",
+          "over": "layers/sequences/ling/over/0013.png"
+        },
+        {
+          "index": 14,
+          "time": 1.4,
+          "under": "layers/sequences/ling/under/0014.png",
+          "over": "layers/sequences/ling/over/0014.png"
+        },
+        {
+          "index": 15,
+          "time": 1.5,
+          "under": "layers/sequences/ling/under/0015.png",
+          "over": "layers/sequences/ling/over/0015.png"
+        },
+        {
+          "index": 16,
+          "time": 1.6,
+          "under": "layers/sequences/ling/under/0016.png",
+          "over": "layers/sequences/ling/over/0016.png"
+        },
+        {
+          "index": 17,
+          "time": 1.7,
+          "under": "layers/sequences/ling/under/0017.png",
+          "over": "layers/sequences/ling/over/0017.png"
+        },
+        {
+          "index": 18,
+          "time": 1.8,
+          "under": "layers/sequences/ling/under/0018.png",
+          "over": "layers/sequences/ling/over/0018.png"
+        },
+        {
+          "index": 19,
+          "time": 1.9,
+          "under": "layers/sequences/ling/under/0019.png",
+          "over": "layers/sequences/ling/over/0019.png"
+        },
+        {
+          "index": 20,
+          "time": 2.0,
+          "under": "layers/sequences/ling/under/0020.png",
+          "over": "layers/sequences/ling/over/0020.png"
+        },
+        {
+          "index": 21,
+          "time": 2.1,
+          "under": "layers/sequences/ling/under/0021.png",
+          "over": "layers/sequences/ling/over/0021.png"
+        },
+        {
+          "index": 22,
+          "time": 2.2,
+          "under": "layers/sequences/ling/under/0022.png",
+          "over": "layers/sequences/ling/over/0022.png"
+        },
+        {
+          "index": 23,
+          "time": 2.3,
+          "under": "layers/sequences/ling/under/0023.png",
+          "over": "layers/sequences/ling/over/0023.png"
+        },
+        {
+          "index": 24,
+          "time": 2.4,
+          "under": "layers/sequences/ling/under/0024.png",
+          "over": "layers/sequences/ling/over/0024.png"
+        },
+        {
+          "index": 25,
+          "time": 2.5,
+          "under": "layers/sequences/ling/under/0025.png",
+          "over": "layers/sequences/ling/over/0025.png"
+        },
+        {
+          "index": 26,
+          "time": 2.6,
+          "under": "layers/sequences/ling/under/0026.png",
+          "over": "layers/sequences/ling/over/0026.png"
+        },
+        {
+          "index": 27,
+          "time": 2.7,
+          "under": "layers/sequences/ling/under/0027.png",
+          "over": "layers/sequences/ling/over/0027.png"
+        },
+        {
+          "index": 28,
+          "time": 2.8,
+          "under": "layers/sequences/ling/under/0028.png",
+          "over": "layers/sequences/ling/over/0028.png"
+        },
+        {
+          "index": 29,
+          "time": 2.9,
+          "under": "layers/sequences/ling/under/0029.png",
+          "over": "layers/sequences/ling/over/0029.png"
+        },
+        {
+          "index": 30,
+          "time": 3.0,
+          "under": "layers/sequences/ling/under/0030.png",
+          "over": "layers/sequences/ling/over/0030.png"
+        },
+        {
+          "index": 31,
+          "time": 3.1,
+          "under": "layers/sequences/ling/under/0031.png",
+          "over": "layers/sequences/ling/over/0031.png"
+        },
+        {
+          "index": 32,
+          "time": 3.2,
+          "under": "layers/sequences/ling/under/0032.png",
+          "over": "layers/sequences/ling/over/0032.png"
+        }
+      ],
+      "light": {
+        "peak_integrated_light": 956670.1,
+        "max_page_coverage_alpha_gt_half": 0.0001,
+        "max_alpha": 192,
+        "max_rgb_visible": 255
+      }
+    },
+    "bao": {
+      "duration": 4.0,
+      "fps": 10,
+      "frame_count": 41,
+      "loop": false,
+      "motif": "更清楚的双层旧金卷云，约 22 片金箔；体积比 r1 更饱满，仍明显轻于珍",
+      "events": [
+        {
+          "time": 0.06,
+          "event": "ignite_incense"
+        },
+        {
+          "time": 0.58,
+          "event": "smoke_and_mist_spread"
+        },
+        {
+          "time": 1.2,
+          "event": "quality_cue_begins"
+        },
+        {
+          "time": 1.68,
+          "event": "quality_readable"
+        },
+        {
+          "time": 2.4,
+          "event": "official_card_turns_from_edge"
+        },
+        {
+          "time": 3.12,
+          "event": "card_fully_open"
+        },
+        {
+          "time": 4.0,
+          "event": "effect_complete_keep_card"
+        }
+      ],
+      "timing_vs_r1": "single-draw cue / flip / flip_end / duration kept identical to r1; only cloud painting, size, opacity, layers and particle count changed",
+      "tracks": {
+        "under": {
+          "z": 10,
+          "blend": "normal",
+          "path_pattern": "layers/sequences/bao/under/%04d.png"
+        },
+        "official_card": {
+          "z": 20,
+          "asset": "runtime",
+          "rect": [
+            216,
+            396,
+            288,
+            384
+          ],
+          "anchor": [
+            360,
+            588
+          ],
+          "visible_before_flip": false,
+          "scale_x_keyframes": [
+            {
+              "time": 0,
+              "value": 0
+            },
+            {
+              "time": 2.4,
+              "value": 0.012
+            },
+            {
+              "time": 3.12,
+              "value": 1
+            },
+            {
+              "time": 4.0,
+              "value": 1
+            }
+          ],
+          "scale_y": 1,
+          "easing_between_flip_and_open": "smoothstep(0,1,u)",
+          "alpha_keyframes": [
+            {
+              "time": 0,
+              "value": 0
+            },
+            {
+              "time": 2.4,
+              "value": 0
+            },
+            {
+              "time": 2.48,
+              "value": 1
+            },
+            {
+              "time": 4.0,
+              "value": 1
+            }
+          ]
+        },
+        "over": {
+          "z": 30,
+          "blend": "normal",
+          "path_pattern": "layers/sequences/bao/over/%04d.png"
+        }
+      },
+      "frames": [
+        {
+          "index": 0,
+          "time": 0.0,
+          "under": "layers/sequences/bao/under/0000.png",
+          "over": "layers/sequences/bao/over/0000.png"
+        },
+        {
+          "index": 1,
+          "time": 0.1,
+          "under": "layers/sequences/bao/under/0001.png",
+          "over": "layers/sequences/bao/over/0001.png"
+        },
+        {
+          "index": 2,
+          "time": 0.2,
+          "under": "layers/sequences/bao/under/0002.png",
+          "over": "layers/sequences/bao/over/0002.png"
+        },
+        {
+          "index": 3,
+          "time": 0.3,
+          "under": "layers/sequences/bao/under/0003.png",
+          "over": "layers/sequences/bao/over/0003.png"
+        },
+        {
+          "index": 4,
+          "time": 0.4,
+          "under": "layers/sequences/bao/under/0004.png",
+          "over": "layers/sequences/bao/over/0004.png"
+        },
+        {
+          "index": 5,
+          "time": 0.5,
+          "under": "layers/sequences/bao/under/0005.png",
+          "over": "layers/sequences/bao/over/0005.png"
+        },
+        {
+          "index": 6,
+          "time": 0.6,
+          "under": "layers/sequences/bao/under/0006.png",
+          "over": "layers/sequences/bao/over/0006.png"
+        },
+        {
+          "index": 7,
+          "time": 0.7,
+          "under": "layers/sequences/bao/under/0007.png",
+          "over": "layers/sequences/bao/over/0007.png"
+        },
+        {
+          "index": 8,
+          "time": 0.8,
+          "under": "layers/sequences/bao/under/0008.png",
+          "over": "layers/sequences/bao/over/0008.png"
+        },
+        {
+          "index": 9,
+          "time": 0.9,
+          "under": "layers/sequences/bao/under/0009.png",
+          "over": "layers/sequences/bao/over/0009.png"
+        },
+        {
+          "index": 10,
+          "time": 1.0,
+          "under": "layers/sequences/bao/under/0010.png",
+          "over": "layers/sequences/bao/over/0010.png"
+        },
+        {
+          "index": 11,
+          "time": 1.1,
+          "under": "layers/sequences/bao/under/0011.png",
+          "over": "layers/sequences/bao/over/0011.png"
+        },
+        {
+          "index": 12,
+          "time": 1.2,
+          "under": "layers/sequences/bao/under/0012.png",
+          "over": "layers/sequences/bao/over/0012.png"
+        },
+        {
+          "index": 13,
+          "time": 1.3,
+          "under": "layers/sequences/bao/under/0013.png",
+          "over": "layers/sequences/bao/over/0013.png"
+        },
+        {
+          "index": 14,
+          "time": 1.4,
+          "under": "layers/sequences/bao/under/0014.png",
+          "over": "layers/sequences/bao/over/0014.png"
+        },
+        {
+          "index": 15,
+          "time": 1.5,
+          "under": "layers/sequences/bao/under/0015.png",
+          "over": "layers/sequences/bao/over/0015.png"
+        },
+        {
+          "index": 16,
+          "time": 1.6,
+          "under": "layers/sequences/bao/under/0016.png",
+          "over": "layers/sequences/bao/over/0016.png"
+        },
+        {
+          "index": 17,
+          "time": 1.7,
+          "under": "layers/sequences/bao/under/0017.png",
+          "over": "layers/sequences/bao/over/0017.png"
+        },
+        {
+          "index": 18,
+          "time": 1.8,
+          "under": "layers/sequences/bao/under/0018.png",
+          "over": "layers/sequences/bao/over/0018.png"
+        },
+        {
+          "index": 19,
+          "time": 1.9,
+          "under": "layers/sequences/bao/under/0019.png",
+          "over": "layers/sequences/bao/over/0019.png"
+        },
+        {
+          "index": 20,
+          "time": 2.0,
+          "under": "layers/sequences/bao/under/0020.png",
+          "over": "layers/sequences/bao/over/0020.png"
+        },
+        {
+          "index": 21,
+          "time": 2.1,
+          "under": "layers/sequences/bao/under/0021.png",
+          "over": "layers/sequences/bao/over/0021.png"
+        },
+        {
+          "index": 22,
+          "time": 2.2,
+          "under": "layers/sequences/bao/under/0022.png",
+          "over": "layers/sequences/bao/over/0022.png"
+        },
+        {
+          "index": 23,
+          "time": 2.3,
+          "under": "layers/sequences/bao/under/0023.png",
+          "over": "layers/sequences/bao/over/0023.png"
+        },
+        {
+          "index": 24,
+          "time": 2.4,
+          "under": "layers/sequences/bao/under/0024.png",
+          "over": "layers/sequences/bao/over/0024.png"
+        },
+        {
+          "index": 25,
+          "time": 2.5,
+          "under": "layers/sequences/bao/under/0025.png",
+          "over": "layers/sequences/bao/over/0025.png"
+        },
+        {
+          "index": 26,
+          "time": 2.6,
+          "under": "layers/sequences/bao/under/0026.png",
+          "over": "layers/sequences/bao/over/0026.png"
+        },
+        {
+          "index": 27,
+          "time": 2.7,
+          "under": "layers/sequences/bao/under/0027.png",
+          "over": "layers/sequences/bao/over/0027.png"
+        },
+        {
+          "index": 28,
+          "time": 2.8,
+          "under": "layers/sequences/bao/under/0028.png",
+          "over": "layers/sequences/bao/over/0028.png"
+        },
+        {
+          "index": 29,
+          "time": 2.9,
+          "under": "layers/sequences/bao/under/0029.png",
+          "over": "layers/sequences/bao/over/0029.png"
+        },
+        {
+          "index": 30,
+          "time": 3.0,
+          "under": "layers/sequences/bao/under/0030.png",
+          "over": "layers/sequences/bao/over/0030.png"
+        },
+        {
+          "index": 31,
+          "time": 3.1,
+          "under": "layers/sequences/bao/under/0031.png",
+          "over": "layers/sequences/bao/over/0031.png"
+        },
+        {
+          "index": 32,
+          "time": 3.2,
+          "under": "layers/sequences/bao/under/0032.png",
+          "over": "layers/sequences/bao/over/0032.png"
+        },
+        {
+          "index": 33,
+          "time": 3.3,
+          "under": "layers/sequences/bao/under/0033.png",
+          "over": "layers/sequences/bao/over/0033.png"
+        },
+        {
+          "index": 34,
+          "time": 3.4,
+          "under": "layers/sequences/bao/under/0034.png",
+          "over": "layers/sequences/bao/over/0034.png"
+        },
+        {
+          "index": 35,
+          "time": 3.5,
+          "under": "layers/sequences/bao/under/0035.png",
+          "over": "layers/sequences/bao/over/0035.png"
+        },
+        {
+          "index": 36,
+          "time": 3.6,
+          "under": "layers/sequences/bao/under/0036.png",
+          "over": "layers/sequences/bao/over/0036.png"
+        },
+        {
+          "index": 37,
+          "time": 3.7,
+          "under": "layers/sequences/bao/under/0037.png",
+          "over": "layers/sequences/bao/over/0037.png"
+        },
+        {
+          "index": 38,
+          "time": 3.8,
+          "under": "layers/sequences/bao/under/0038.png",
+          "over": "layers/sequences/bao/over/0038.png"
+        },
+        {
+          "index": 39,
+          "time": 3.9,
+          "under": "layers/sequences/bao/under/0039.png",
+          "over": "layers/sequences/bao/over/0039.png"
+        },
+        {
+          "index": 40,
+          "time": 4.0,
+          "under": "layers/sequences/bao/under/0040.png",
+          "over": "layers/sequences/bao/over/0040.png"
+        }
+      ],
+      "light": {
+        "peak_integrated_light": 4294724.0,
+        "max_page_coverage_alpha_gt_half": 0.0202,
+        "max_alpha": 238,
+        "max_rgb_visible": 255
+      }
+    },
+    "zhen": {
+      "duration": 4.8,
+      "fps": 10,
+      "frame_count": 49,
+      "loop": false,
+      "motif": "三层浅旧金/灰梅色云花，约 44 片金箔；范围、层次和体量都比 r1 更重，但不闪白盖屏",
+      "events": [
+        {
+          "time": 0.06,
+          "event": "ignite_incense"
+        },
+        {
+          "time": 0.58,
+          "event": "smoke_and_mist_spread"
+        },
+        {
+          "time": 1.35,
+          "event": "quality_cue_begins"
+        },
+        {
+          "time": 1.83,
+          "event": "quality_readable"
+        },
+        {
+          "time": 3.1,
+          "event": "official_card_turns_from_edge"
+        },
+        {
+          "time": 4.0,
+          "event": "card_fully_open"
+        },
+        {
+          "time": 4.8,
+          "event": "effect_complete_keep_card"
+        }
+      ],
+      "timing_vs_r1": "single-draw cue / flip / flip_end / duration kept identical to r1; only cloud painting, size, opacity, layers and particle count changed",
+      "tracks": {
+        "under": {
+          "z": 10,
+          "blend": "normal",
+          "path_pattern": "layers/sequences/zhen/under/%04d.png"
+        },
+        "official_card": {
+          "z": 20,
+          "asset": "runtime",
+          "rect": [
+            216,
+            396,
+            288,
+            384
+          ],
+          "anchor": [
+            360,
+            588
+          ],
+          "visible_before_flip": false,
+          "scale_x_keyframes": [
+            {
+              "time": 0,
+              "value": 0
+            },
+            {
+              "time": 3.1,
+              "value": 0.012
+            },
+            {
+              "time": 4.0,
+              "value": 1
+            },
+            {
+              "time": 4.8,
+              "value": 1
+            }
+          ],
+          "scale_y": 1,
+          "easing_between_flip_and_open": "smoothstep(0,1,u)",
+          "alpha_keyframes": [
+            {
+              "time": 0,
+              "value": 0
+            },
+            {
+              "time": 3.1,
+              "value": 0
+            },
+            {
+              "time": 3.18,
+              "value": 1
+            },
+            {
+              "time": 4.8,
+              "value": 1
+            }
+          ]
+        },
+        "over": {
+          "z": 30,
+          "blend": "normal",
+          "path_pattern": "layers/sequences/zhen/over/%04d.png"
+        }
+      },
+      "frames": [
+        {
+          "index": 0,
+          "time": 0.0,
+          "under": "layers/sequences/zhen/under/0000.png",
+          "over": "layers/sequences/zhen/over/0000.png"
+        },
+        {
+          "index": 1,
+          "time": 0.1,
+          "under": "layers/sequences/zhen/under/0001.png",
+          "over": "layers/sequences/zhen/over/0001.png"
+        },
+        {
+          "index": 2,
+          "time": 0.2,
+          "under": "layers/sequences/zhen/under/0002.png",
+          "over": "layers/sequences/zhen/over/0002.png"
+        },
+        {
+          "index": 3,
+          "time": 0.3,
+          "under": "layers/sequences/zhen/under/0003.png",
+          "over": "layers/sequences/zhen/over/0003.png"
+        },
+        {
+          "index": 4,
+          "time": 0.4,
+          "under": "layers/sequences/zhen/under/0004.png",
+          "over": "layers/sequences/zhen/over/0004.png"
+        },
+        {
+          "index": 5,
+          "time": 0.5,
+          "under": "layers/sequences/zhen/under/0005.png",
+          "over": "layers/sequences/zhen/over/0005.png"
+        },
+        {
+          "index": 6,
+          "time": 0.6,
+          "under": "layers/sequences/zhen/under/0006.png",
+          "over": "layers/sequences/zhen/over/0006.png"
+        },
+        {
+          "index": 7,
+          "time": 0.7,
+          "under": "layers/sequences/zhen/under/0007.png",
+          "over": "layers/sequences/zhen/over/0007.png"
+        },
+        {
+          "index": 8,
+          "time": 0.8,
+          "under": "layers/sequences/zhen/under/0008.png",
+          "over": "layers/sequences/zhen/over/0008.png"
+        },
+        {
+          "index": 9,
+          "time": 0.9,
+          "under": "layers/sequences/zhen/under/0009.png",
+          "over": "layers/sequences/zhen/over/0009.png"
+        },
+        {
+          "index": 10,
+          "time": 1.0,
+          "under": "layers/sequences/zhen/under/0010.png",
+          "over": "layers/sequences/zhen/over/0010.png"
+        },
+        {
+          "index": 11,
+          "time": 1.1,
+          "under": "layers/sequences/zhen/under/0011.png",
+          "over": "layers/sequences/zhen/over/0011.png"
+        },
+        {
+          "index": 12,
+          "time": 1.2,
+          "under": "layers/sequences/zhen/under/0012.png",
+          "over": "layers/sequences/zhen/over/0012.png"
+        },
+        {
+          "index": 13,
+          "time": 1.3,
+          "under": "layers/sequences/zhen/under/0013.png",
+          "over": "layers/sequences/zhen/over/0013.png"
+        },
+        {
+          "index": 14,
+          "time": 1.4,
+          "under": "layers/sequences/zhen/under/0014.png",
+          "over": "layers/sequences/zhen/over/0014.png"
+        },
+        {
+          "index": 15,
+          "time": 1.5,
+          "under": "layers/sequences/zhen/under/0015.png",
+          "over": "layers/sequences/zhen/over/0015.png"
+        },
+        {
+          "index": 16,
+          "time": 1.6,
+          "under": "layers/sequences/zhen/under/0016.png",
+          "over": "layers/sequences/zhen/over/0016.png"
+        },
+        {
+          "index": 17,
+          "time": 1.7,
+          "under": "layers/sequences/zhen/under/0017.png",
+          "over": "layers/sequences/zhen/over/0017.png"
+        },
+        {
+          "index": 18,
+          "time": 1.8,
+          "under": "layers/sequences/zhen/under/0018.png",
+          "over": "layers/sequences/zhen/over/0018.png"
+        },
+        {
+          "index": 19,
+          "time": 1.9,
+          "under": "layers/sequences/zhen/under/0019.png",
+          "over": "layers/sequences/zhen/over/0019.png"
+        },
+        {
+          "index": 20,
+          "time": 2.0,
+          "under": "layers/sequences/zhen/under/0020.png",
+          "over": "layers/sequences/zhen/over/0020.png"
+        },
+        {
+          "index": 21,
+          "time": 2.1,
+          "under": "layers/sequences/zhen/under/0021.png",
+          "over": "layers/sequences/zhen/over/0021.png"
+        },
+        {
+          "index": 22,
+          "time": 2.2,
+          "under": "layers/sequences/zhen/under/0022.png",
+          "over": "layers/sequences/zhen/over/0022.png"
+        },
+        {
+          "index": 23,
+          "time": 2.3,
+          "under": "layers/sequences/zhen/under/0023.png",
+          "over": "layers/sequences/zhen/over/0023.png"
+        },
+        {
+          "index": 24,
+          "time": 2.4,
+          "under": "layers/sequences/zhen/under/0024.png",
+          "over": "layers/sequences/zhen/over/0024.png"
+        },
+        {
+          "index": 25,
+          "time": 2.5,
+          "under": "layers/sequences/zhen/under/0025.png",
+          "over": "layers/sequences/zhen/over/0025.png"
+        },
+        {
+          "index": 26,
+          "time": 2.6,
+          "under": "layers/sequences/zhen/under/0026.png",
+          "over": "layers/sequences/zhen/over/0026.png"
+        },
+        {
+          "index": 27,
+          "time": 2.7,
+          "under": "layers/sequences/zhen/under/0027.png",
+          "over": "layers/sequences/zhen/over/0027.png"
+        },
+        {
+          "index": 28,
+          "time": 2.8,
+          "under": "layers/sequences/zhen/under/0028.png",
+          "over": "layers/sequences/zhen/over/0028.png"
+        },
+        {
+          "index": 29,
+          "time": 2.9,
+          "under": "layers/sequences/zhen/under/0029.png",
+          "over": "layers/sequences/zhen/over/0029.png"
+        },
+        {
+          "index": 30,
+          "time": 3.0,
+          "under": "layers/sequences/zhen/under/0030.png",
+          "over": "layers/sequences/zhen/over/0030.png"
+        },
+        {
+          "index": 31,
+          "time": 3.1,
+          "under": "layers/sequences/zhen/under/0031.png",
+          "over": "layers/sequences/zhen/over/0031.png"
+        },
+        {
+          "index": 32,
+          "time": 3.2,
+          "under": "layers/sequences/zhen/under/0032.png",
+          "over": "layers/sequences/zhen/over/0032.png"
+        },
+        {
+          "index": 33,
+          "time": 3.3,
+          "under": "layers/sequences/zhen/under/0033.png",
+          "over": "layers/sequences/zhen/over/0033.png"
+        },
+        {
+          "index": 34,
+          "time": 3.4,
+          "under": "layers/sequences/zhen/under/0034.png",
+          "over": "layers/sequences/zhen/over/0034.png"
+        },
+        {
+          "index": 35,
+          "time": 3.5,
+          "under": "layers/sequences/zhen/under/0035.png",
+          "over": "layers/sequences/zhen/over/0035.png"
+        },
+        {
+          "index": 36,
+          "time": 3.6,
+          "under": "layers/sequences/zhen/under/0036.png",
+          "over": "layers/sequences/zhen/over/0036.png"
+        },
+        {
+          "index": 37,
+          "time": 3.7,
+          "under": "layers/sequences/zhen/under/0037.png",
+          "over": "layers/sequences/zhen/over/0037.png"
+        },
+        {
+          "index": 38,
+          "time": 3.8,
+          "under": "layers/sequences/zhen/under/0038.png",
+          "over": "layers/sequences/zhen/over/0038.png"
+        },
+        {
+          "index": 39,
+          "time": 3.9,
+          "under": "layers/sequences/zhen/under/0039.png",
+          "over": "layers/sequences/zhen/over/0039.png"
+        },
+        {
+          "index": 40,
+          "time": 4.0,
+          "under": "layers/sequences/zhen/under/0040.png",
+          "over": "layers/sequences/zhen/over/0040.png"
+        },
+        {
+          "index": 41,
+          "time": 4.1,
+          "under": "layers/sequences/zhen/under/0041.png",
+          "over": "layers/sequences/zhen/over/0041.png"
+        },
+        {
+          "index": 42,
+          "time": 4.2,
+          "under": "layers/sequences/zhen/under/0042.png",
+          "over": "layers/sequences/zhen/over/0042.png"
+        },
+        {
+          "index": 43,
+          "time": 4.3,
+          "under": "layers/sequences/zhen/under/0043.png",
+          "over": "layers/sequences/zhen/over/0043.png"
+        },
+        {
+          "index": 44,
+          "time": 4.4,
+          "under": "layers/sequences/zhen/under/0044.png",
+          "over": "layers/sequences/zhen/over/0044.png"
+        },
+        {
+          "index": 45,
+          "time": 4.5,
+          "under": "layers/sequences/zhen/under/0045.png",
+          "over": "layers/sequences/zhen/over/0045.png"
+        },
+        {
+          "index": 46,
+          "time": 4.6,
+          "under": "layers/sequences/zhen/under/0046.png",
+          "over": "layers/sequences/zhen/over/0046.png"
+        },
+        {
+          "index": 47,
+          "time": 4.7,
+          "under": "layers/sequences/zhen/under/0047.png",
+          "over": "layers/sequences/zhen/over/0047.png"
+        },
+        {
+          "index": 48,
+          "time": 4.8,
+          "under": "layers/sequences/zhen/under/0048.png",
+          "over": "layers/sequences/zhen/over/0048.png"
+        }
+      ],
+      "light": {
+        "peak_integrated_light": 15643354.1,
+        "max_page_coverage_alpha_gt_half": 0.1377,
+        "max_alpha": 244,
+        "max_rgb_visible": 255
+      }
+    }
+  },
+  "ten_draw": {
+    "preview_set": "mixed official 灵宠 placeholders; not a real 十问 result",
+    "placeholders": [
+      {
+        "name": "霜魄狐",
+        "file": "shuanghu.jpg",
+        "quality": "灵"
+      },
+      {
+        "name": "翠羽猿",
+        "file": "yuan.jpg",
+        "quality": "灵"
+      },
+      {
+        "name": "丹火鸦",
+        "file": "huya.jpg",
+        "quality": "灵"
+      },
+      {
+        "name": "金线蝎",
+        "file": "jinxie.jpg",
+        "quality": "灵"
+      },
+      {
+        "name": "熔岩牛",
+        "file": "rongniu.jpg",
+        "quality": "灵"
+      },
+      {
+        "name": "斩金犀",
+        "file": "jinxi.jpg",
+        "quality": "灵"
+      },
+      {
+        "name": "赭岩象",
+        "file": "xiang.jpg",
+        "quality": "宝"
+      },
+      {
+        "name": "噬金雕",
+        "file": "diao.jpg",
+        "quality": "宝"
+      },
+      {
+        "name": "焚天虎",
+        "file": "fenghu.jpg",
+        "quality": "宝"
+      },
+      {
+        "name": "破军金猊",
+        "file": "jinni.jpg",
+        "quality": "珍"
+      }
+    ],
+    "governing_quality": "珍",
+    "cloud": "uses 珍-tier clouds because the batch contains 珍",
+    "duration": 5.6,
+    "timing_note": "incense / smoke / cue / flip / flip_end stay on the 珍 single-draw clock (1.35/3.1/4.0); only the end hold is extended by 0.8s to 5.6s so ten cards can be read on the altar. Fade of clouds starts slightly later (fe+0.50) so they linger into the hold, then drop to a transparent final frame.",
+    "events": [
+      {
+        "time": 0.06,
+        "event": "ignite_incense"
+      },
+      {
+        "time": 0.58,
+        "event": "smoke_and_mist_spread"
+      },
+      {
+        "time": 1.35,
+        "event": "quality_cue_begins (highest quality)"
+      },
+      {
+        "time": 1.83,
+        "event": "quality_readable"
+      },
+      {
+        "time": 3.1,
+        "event": "all_ten_cards_turn_from_edge_together"
+      },
+      {
+        "time": 4.0,
+        "event": "all_ten_cards_fully_open"
+      },
+      {
+        "time": 5.6,
+        "event": "effect_complete_keep_cards_then_existing_result_page"
+      }
+    ],
+    "frames": [
+      {
+        "index": 0,
+        "time": 0.0,
+        "under": "layers/sequences/ten-zhen/under/0000.png",
+        "over": "layers/sequences/ten-zhen/over/0000.png"
+      },
+      {
+        "index": 1,
+        "time": 0.1,
+        "under": "layers/sequences/ten-zhen/under/0001.png",
+        "over": "layers/sequences/ten-zhen/over/0001.png"
+      },
+      {
+        "index": 2,
+        "time": 0.2,
+        "under": "layers/sequences/ten-zhen/under/0002.png",
+        "over": "layers/sequences/ten-zhen/over/0002.png"
+      },
+      {
+        "index": 3,
+        "time": 0.3,
+        "under": "layers/sequences/ten-zhen/under/0003.png",
+        "over": "layers/sequences/ten-zhen/over/0003.png"
+      },
+      {
+        "index": 4,
+        "time": 0.4,
+        "under": "layers/sequences/ten-zhen/under/0004.png",
+        "over": "layers/sequences/ten-zhen/over/0004.png"
+      },
+      {
+        "index": 5,
+        "time": 0.5,
+        "under": "layers/sequences/ten-zhen/under/0005.png",
+        "over": "layers/sequences/ten-zhen/over/0005.png"
+      },
+      {
+        "index": 6,
+        "time": 0.6,
+        "under": "layers/sequences/ten-zhen/under/0006.png",
+        "over": "layers/sequences/ten-zhen/over/0006.png"
+      },
+      {
+        "index": 7,
+        "time": 0.7,
+        "under": "layers/sequences/ten-zhen/under/0007.png",
+        "over": "layers/sequences/ten-zhen/over/0007.png"
+      },
+      {
+        "index": 8,
+        "time": 0.8,
+        "under": "layers/sequences/ten-zhen/under/0008.png",
+        "over": "layers/sequences/ten-zhen/over/0008.png"
+      },
+      {
+        "index": 9,
+        "time": 0.9,
+        "under": "layers/sequences/ten-zhen/under/0009.png",
+        "over": "layers/sequences/ten-zhen/over/0009.png"
+      },
+      {
+        "index": 10,
+        "time": 1.0,
+        "under": "layers/sequences/ten-zhen/under/0010.png",
+        "over": "layers/sequences/ten-zhen/over/0010.png"
+      },
+      {
+        "index": 11,
+        "time": 1.1,
+        "under": "layers/sequences/ten-zhen/under/0011.png",
+        "over": "layers/sequences/ten-zhen/over/0011.png"
+      },
+      {
+        "index": 12,
+        "time": 1.2,
+        "under": "layers/sequences/ten-zhen/under/0012.png",
+        "over": "layers/sequences/ten-zhen/over/0012.png"
+      },
+      {
+        "index": 13,
+        "time": 1.3,
+        "under": "layers/sequences/ten-zhen/under/0013.png",
+        "over": "layers/sequences/ten-zhen/over/0013.png"
+      },
+      {
+        "index": 14,
+        "time": 1.4,
+        "under": "layers/sequences/ten-zhen/under/0014.png",
+        "over": "layers/sequences/ten-zhen/over/0014.png"
+      },
+      {
+        "index": 15,
+        "time": 1.5,
+        "under": "layers/sequences/ten-zhen/under/0015.png",
+        "over": "layers/sequences/ten-zhen/over/0015.png"
+      },
+      {
+        "index": 16,
+        "time": 1.6,
+        "under": "layers/sequences/ten-zhen/under/0016.png",
+        "over": "layers/sequences/ten-zhen/over/0016.png"
+      },
+      {
+        "index": 17,
+        "time": 1.7,
+        "under": "layers/sequences/ten-zhen/under/0017.png",
+        "over": "layers/sequences/ten-zhen/over/0017.png"
+      },
+      {
+        "index": 18,
+        "time": 1.8,
+        "under": "layers/sequences/ten-zhen/under/0018.png",
+        "over": "layers/sequences/ten-zhen/over/0018.png"
+      },
+      {
+        "index": 19,
+        "time": 1.9,
+        "under": "layers/sequences/ten-zhen/under/0019.png",
+        "over": "layers/sequences/ten-zhen/over/0019.png"
+      },
+      {
+        "index": 20,
+        "time": 2.0,
+        "under": "layers/sequences/ten-zhen/under/0020.png",
+        "over": "layers/sequences/ten-zhen/over/0020.png"
+      },
+      {
+        "index": 21,
+        "time": 2.1,
+        "under": "layers/sequences/ten-zhen/under/0021.png",
+        "over": "layers/sequences/ten-zhen/over/0021.png"
+      },
+      {
+        "index": 22,
+        "time": 2.2,
+        "under": "layers/sequences/ten-zhen/under/0022.png",
+        "over": "layers/sequences/ten-zhen/over/0022.png"
+      },
+      {
+        "index": 23,
+        "time": 2.3,
+        "under": "layers/sequences/ten-zhen/under/0023.png",
+        "over": "layers/sequences/ten-zhen/over/0023.png"
+      },
+      {
+        "index": 24,
+        "time": 2.4,
+        "under": "layers/sequences/ten-zhen/under/0024.png",
+        "over": "layers/sequences/ten-zhen/over/0024.png"
+      },
+      {
+        "index": 25,
+        "time": 2.5,
+        "under": "layers/sequences/ten-zhen/under/0025.png",
+        "over": "layers/sequences/ten-zhen/over/0025.png"
+      },
+      {
+        "index": 26,
+        "time": 2.6,
+        "under": "layers/sequences/ten-zhen/under/0026.png",
+        "over": "layers/sequences/ten-zhen/over/0026.png"
+      },
+      {
+        "index": 27,
+        "time": 2.7,
+        "under": "layers/sequences/ten-zhen/under/0027.png",
+        "over": "layers/sequences/ten-zhen/over/0027.png"
+      },
+      {
+        "index": 28,
+        "time": 2.8,
+        "under": "layers/sequences/ten-zhen/under/0028.png",
+        "over": "layers/sequences/ten-zhen/over/0028.png"
+      },
+      {
+        "index": 29,
+        "time": 2.9,
+        "under": "layers/sequences/ten-zhen/under/0029.png",
+        "over": "layers/sequences/ten-zhen/over/0029.png"
+      },
+      {
+        "index": 30,
+        "time": 3.0,
+        "under": "layers/sequences/ten-zhen/under/0030.png",
+        "over": "layers/sequences/ten-zhen/over/0030.png"
+      },
+      {
+        "index": 31,
+        "time": 3.1,
+        "under": "layers/sequences/ten-zhen/under/0031.png",
+        "over": "layers/sequences/ten-zhen/over/0031.png"
+      },
+      {
+        "index": 32,
+        "time": 3.2,
+        "under": "layers/sequences/ten-zhen/under/0032.png",
+        "over": "layers/sequences/ten-zhen/over/0032.png"
+      },
+      {
+        "index": 33,
+        "time": 3.3,
+        "under": "layers/sequences/ten-zhen/under/0033.png",
+        "over": "layers/sequences/ten-zhen/over/0033.png"
+      },
+      {
+        "index": 34,
+        "time": 3.4,
+        "under": "layers/sequences/ten-zhen/under/0034.png",
+        "over": "layers/sequences/ten-zhen/over/0034.png"
+      },
+      {
+        "index": 35,
+        "time": 3.5,
+        "under": "layers/sequences/ten-zhen/under/0035.png",
+        "over": "layers/sequences/ten-zhen/over/0035.png"
+      },
+      {
+        "index": 36,
+        "time": 3.6,
+        "under": "layers/sequences/ten-zhen/under/0036.png",
+        "over": "layers/sequences/ten-zhen/over/0036.png"
+      },
+      {
+        "index": 37,
+        "time": 3.7,
+        "under": "layers/sequences/ten-zhen/under/0037.png",
+        "over": "layers/sequences/ten-zhen/over/0037.png"
+      },
+      {
+        "index": 38,
+        "time": 3.8,
+        "under": "layers/sequences/ten-zhen/under/0038.png",
+        "over": "layers/sequences/ten-zhen/over/0038.png"
+      },
+      {
+        "index": 39,
+        "time": 3.9,
+        "under": "layers/sequences/ten-zhen/under/0039.png",
+        "over": "layers/sequences/ten-zhen/over/0039.png"
+      },
+      {
+        "index": 40,
+        "time": 4.0,
+        "under": "layers/sequences/ten-zhen/under/0040.png",
+        "over": "layers/sequences/ten-zhen/over/0040.png"
+      },
+      {
+        "index": 41,
+        "time": 4.1,
+        "under": "layers/sequences/ten-zhen/under/0041.png",
+        "over": "layers/sequences/ten-zhen/over/0041.png"
+      },
+      {
+        "index": 42,
+        "time": 4.2,
+        "under": "layers/sequences/ten-zhen/under/0042.png",
+        "over": "layers/sequences/ten-zhen/over/0042.png"
+      },
+      {
+        "index": 43,
+        "time": 4.3,
+        "under": "layers/sequences/ten-zhen/under/0043.png",
+        "over": "layers/sequences/ten-zhen/over/0043.png"
+      },
+      {
+        "index": 44,
+        "time": 4.4,
+        "under": "layers/sequences/ten-zhen/under/0044.png",
+        "over": "layers/sequences/ten-zhen/over/0044.png"
+      },
+      {
+        "index": 45,
+        "time": 4.5,
+        "under": "layers/sequences/ten-zhen/under/0045.png",
+        "over": "layers/sequences/ten-zhen/over/0045.png"
+      },
+      {
+        "index": 46,
+        "time": 4.6,
+        "under": "layers/sequences/ten-zhen/under/0046.png",
+        "over": "layers/sequences/ten-zhen/over/0046.png"
+      },
+      {
+        "index": 47,
+        "time": 4.7,
+        "under": "layers/sequences/ten-zhen/under/0047.png",
+        "over": "layers/sequences/ten-zhen/over/0047.png"
+      },
+      {
+        "index": 48,
+        "time": 4.8,
+        "under": "layers/sequences/ten-zhen/under/0048.png",
+        "over": "layers/sequences/ten-zhen/over/0048.png"
+      },
+      {
+        "index": 49,
+        "time": 4.9,
+        "under": "layers/sequences/ten-zhen/under/0049.png",
+        "over": "layers/sequences/ten-zhen/over/0049.png"
+      },
+      {
+        "index": 50,
+        "time": 5.0,
+        "under": "layers/sequences/ten-zhen/under/0050.png",
+        "over": "layers/sequences/ten-zhen/over/0050.png"
+      },
+      {
+        "index": 51,
+        "time": 5.1,
+        "under": "layers/sequences/ten-zhen/under/0051.png",
+        "over": "layers/sequences/ten-zhen/over/0051.png"
+      },
+      {
+        "index": 52,
+        "time": 5.2,
+        "under": "layers/sequences/ten-zhen/under/0052.png",
+        "over": "layers/sequences/ten-zhen/over/0052.png"
+      },
+      {
+        "index": 53,
+        "time": 5.3,
+        "under": "layers/sequences/ten-zhen/under/0053.png",
+        "over": "layers/sequences/ten-zhen/over/0053.png"
+      },
+      {
+        "index": 54,
+        "time": 5.4,
+        "under": "layers/sequences/ten-zhen/under/0054.png",
+        "over": "layers/sequences/ten-zhen/over/0054.png"
+      },
+      {
+        "index": 55,
+        "time": 5.5,
+        "under": "layers/sequences/ten-zhen/under/0055.png",
+        "over": "layers/sequences/ten-zhen/over/0055.png"
+      },
+      {
+        "index": 56,
+        "time": 5.6,
+        "under": "layers/sequences/ten-zhen/under/0056.png",
+        "over": "layers/sequences/ten-zhen/over/0056.png"
+      }
+    ],
+    "light": {
+      "peak_integrated_light": 15860828.5,
+      "max_page_coverage_alpha_gt_half": 0.1399,
+      "max_alpha": 245,
+      "max_rgb_visible": 255
+    }
+  }
+}

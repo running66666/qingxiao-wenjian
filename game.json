@@ -1,0 +1,32 @@
+{
+  "deviceOrientation": "portrait",
+  "showStatusBar": false,
+  "networkTimeout": {
+    "request": 5000,
+    "connectSocket": 5000,
+    "uploadFile": 5000,
+    "downloadFile": 5000
+  },
+  "subpackages": [
+    {
+      "name": "extra-ui",
+      "root": "extra-ui"
+    },
+    {
+      "name": "extra-battle",
+      "root": "extra-battle"
+    },
+    {
+      "name": "extra-font",
+      "root": "extra-font"
+    },
+    {
+      "name": "extra-vfx",
+      "root": "extra-vfx"
+    },
+    {
+      "name": "extra-reveal",
+      "root": "extra-reveal"
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "sfx_anxiang": {
+    "bytes": 27628,
+    "src": "extra-vfx/audio/sfx_anxiang.mp3"
+  },
+  "sfx_bingpo": {
+    "bytes": 29718,
+    "src": "extra-vfx/audio/sfx_bingpo.mp3"
+  },
+  "sfx_chanzhi": {
+    "bytes": 12163,
+    "src": "extra-vfx/audio/sfx_chanzhi.mp3"
+  },
+  "sfx_chaojia": {
+    "bytes": 25538,
+    "src": "extra-vfx/audio/sfx_chaojia.mp3"
+  },
+  "sfx_chaomen": {
+    "bytes": 6730,
+    "src": "extra-vfx/audio/sfx_chaomen.mp3"
+  },
+  "sfx_chensha": {
+    "bytes": 20523,
+    "src": "extra-vfx/audio/sfx_chensha.mp3"
+  },
+  "sfx_chuanlin_hit1": {
+    "bytes": 9656,
+    "src": "extra-vfx/audio/sfx_chuanlin_hit1.mp3"
+  },
+  "sfx_chuanlin_hit2": {
+    "bytes": 15507,
+    "src": "extra-vfx/audio/sfx_chuanlin_hit2.mp3"
+  },
+  "sfx_chuanyang": {
+    "bytes": 8820,
+    "src": "extra-vfx/audio/sfx_chuanyang.mp3"
+  },
+  "sfx_chunhui": {
+    "bytes": 7566,
+    "src": "extra-vfx/audio/sfx_chunhui.mp3"
+  },
+  "sfx_chunsheng": {
+    "bytes": 17179,
+    "src": "extra-vfx/audio/sfx_chunsheng.mp3"
+  },
+  "sfx_dianfeng": {
+    "bytes": 5476,
+    "src": "extra-vfx/audio/sfx_dianfeng.mp3"
+  },
+  "sfx_dianmai": {
+    "bytes": 4640,
+    "src": "extra-vfx/audio/sfx_dianmai.mp3"
+  },
+  "sfx_dichen": {
+    "bytes": 14671,
+    "src": "extra-vfx/audio/sfx_dichen.mp3"
+  },
+  "sfx_dilie": {
+    "bytes": 20941,
+    "src": "extra-vfx/audio/sfx_dilie.mp3"
+  },
+  "sfx_dutang": {
+    "bytes": 15925,
+    "src": "extra-vfx/audio/sfx_dutang.mp3"
+  },
+  "sfx_enhance_success": {
+    "bytes": 10492,
+    "src": "extra-vfx/audio/sfx_enhance_success.mp3"
+  },
+  "sfx_feixing": {
+    "bytes": 5476,
+    "src": "extra-vfx/audio/sfx_feixing.mp3"
+  },
+  "sfx_fencheng": {
+    "bytes": 19269,
+    "src": "extra-vfx/audio/sfx_fencheng.mp3"
+  },
+  "sfx_fenghai": {
+    "bytes": 26792,
+    "src": "extra-vfx/audio/sfx_fenghai.mp3"
+  },
+  "sfx_fentian": {
+    "bytes": 15507,
+    "src": "extra-vfx/audio/sfx_fentian.mp3"
+  },
+  "sfx_fenzhua": {
+    "bytes": 6730,
+    "src": "extra-vfx/audio/sfx_fenzhua.mp3"
+  },
+  "sfx_fuchong": {
+    "bytes": 5476,
+    "src": "extra-vfx/audio/sfx_fuchong.mp3"
+  },
+  "sfx_fumu": {
+    "bytes": 14253,
+    "src": "extra-vfx/audio/sfx_fumu.mp3"
+  },
+  "sfx_fuyuan": {
+    "bytes": 11745,
+    "src": "extra-vfx/audio/sfx_fuyuan.mp3"
+  },
+  "sfx_guben": {
+    "bytes": 19269,
+    "src": "extra-vfx/audio/sfx_guben.mp3"
+  },
+  "sfx_gumuchengyuan": {
+    "bytes": 17597,
+    "src": "extra-vfx/audio/sfx_gumuchengyuan.mp3"
+  },
+  "sfx_hanchao": {
+    "bytes": 18433,
+    "src": "extra-vfx/audio/sfx_hanchao.mp3"
+  },
+  "sfx_hantanyong": {
+    "bytes": 26374,
+    "src": "extra-vfx/audio/sfx_hantanyong.mp3"
+  },
+  "sfx_heal": {
+    "bytes": 61065,
+    "src": "extra-vfx/audio/sfx_heal.mp3"
+  },
+  "sfx_hongzhuangling": {
+    "bytes": 20941,
+    "src": "extra-vfx/audio/sfx_hongzhuangling.mp3"
+  },
+  "sfx_huifengci": {
+    "bytes": 18851,
+    "src": "extra-vfx/audio/sfx_huifengci.mp3"
+  },
+  "sfx_huoxing": {
+    "bytes": 5894,
+    "src": "extra-vfx/audio/sfx_huoxing.mp3"
+  },
+  "sfx_huoyu": {
+    "bytes": 25956,
+    "src": "extra-vfx/audio/sfx_huoyu.mp3"
+  },
+  "sfx_jiaoyin": {
+    "bytes": 26374,
+    "src": "extra-vfx/audio/sfx_jiaoyin.mp3"
+  },
+  "sfx_jinduci": {
+    "bytes": 13417,
+    "src": "extra-vfx/audio/sfx_jinduci.mp3"
+  },
+  "sfx_jinni_pojun": {
+    "bytes": 18015,
+    "src": "extra-vfx/audio/sfx_jinni_pojun.mp3"
+  },
+  "sfx_jinni_roar": {
+    "bytes": 14671,
+    "src": "extra-vfx/audio/sfx_jinni_roar.mp3"
+  },
+  "sfx_jinyuliekong": {
+    "bytes": 18851,
+    "src": "extra-vfx/audio/sfx_jinyuliekong.mp3"
+  },
+  "sfx_jinzhen": {
+    "bytes": 5476,
+    "src": "extra-vfx/audio/sfx_jinzhen.mp3"
+  },
+  "sfx_jinzhua": {
+    "bytes": 5476,
+    "src": "extra-vfx/audio/sfx_jinzhua.mp3"
+  },
+  "sfx_juexi": {
+    "bytes": 14253,
+    "src": "extra-vfx/audio/sfx_juexi.mp3"
+  },
+  "sfx_kaishandi": {
+    "bytes": 21776,
+    "src": "extra-vfx/audio/sfx_kaishandi.mp3"
+  },
+  "sfx_kanshan": {
+    "bytes": 26792,
+    "src": "extra-vfx/audio/sfx_kanshan.mp3"
+  },
+  "sfx_lianshe_hit1": {
+    "bytes": 8820,
+    "src": "extra-vfx/audio/sfx_lianshe_hit1.mp3"
+  },
+  "sfx_lianshe_hit2": {
+    "bytes": 8402,
+    "src": "extra-vfx/audio/sfx_lianshe_hit2.mp3"
+  },
+  "sfx_liaoyu": {
+    "bytes": 18851,
+    "src": "extra-vfx/audio/sfx_liaoyu.mp3"
+  },
+  "sfx_liaoyuan": {
+    "bytes": 8820,
+    "src": "extra-vfx/audio/sfx_liaoyuan.mp3"
+  },
+  "sfx_liekou": {
+    "bytes": 5894,
+    "src": "extra-vfx/audio/sfx_liekou.mp3"
+  },
+  "sfx_lieshan": {
+    "bytes": 16761,
+    "src": "extra-vfx/audio/sfx_lieshan.mp3"
+  },
+  "sfx_lieyansi": {
+    "bytes": 26792,
+    "src": "extra-vfx/audio/sfx_lieyansi.mp3"
+  },
+  "sfx_lieyue": {
+    "bytes": 12999,
+    "src": "extra-vfx/audio/sfx_lieyue.mp3"
+  },
+  "sfx_liezhending": {
+    "bytes": 25956,
+    "src": "extra-vfx/audio/sfx_liezhending.mp3"
+  },
+  "sfx_luanhuo": {
+    "bytes": 25538,
+    "src": "extra-vfx/audio/sfx_luanhuo.mp3"
+  },
+  "sfx_luhua": {
+    "bytes": 5058,
+    "src": "extra-vfx/audio/sfx_luhua.mp3"
+  },
+  "sfx_luoyan": {
+    "bytes": 20941,
+    "src": "extra-vfx/audio/sfx_luoyan.mp3"
+  },
+  "sfx_miyan": {
+    "bytes": 23448,
+    "src": "extra-vfx/audio/sfx_miyan.mp3"
+  },
+  "sfx_ningshuang": {
+    "bytes": 17179,
+    "src": "extra-vfx/audio/sfx_ningshuang.mp3"
+  },
+  "sfx_pet_bite": {
+    "bytes": 9238,
+    "src": "extra-vfx/audio/sfx_pet_bite.mp3"
+  },
+  "sfx_pojunxiao": {
+    "bytes": 8820,
+    "src": "extra-vfx/audio/sfx_pojunxiao.mp3"
+  },
+  "sfx_pozhan": {
+    "bytes": 6730,
+    "src": "extra-vfx/audio/sfx_pozhan.mp3"
+  },
+  "sfx_pozhen": {
+    "bytes": 16761,
+    "src": "extra-vfx/audio/sfx_pozhen.mp3"
+  },
+  "sfx_qianli": {
+    "bytes": 19687,
+    "src": "extra-vfx/audio/sfx_qianli.mp3"
+  },
+  "sfx_qianshuang": {
+    "bytes": 26792,
+    "src": "extra-vfx/audio/sfx_qianshuang.mp3"
+  },
+  "sfx_qinglian": {
+    "bytes": 6312,
+    "src": "extra-vfx/audio/sfx_qinglian.mp3"
+  },
+  "sfx_rongyanta": {
+    "bytes": 25120,
+    "src": "extra-vfx/audio/sfx_rongyanta.mp3"
+  },
+  "sfx_rongzhuang": {
+    "bytes": 6730,
+    "src": "extra-vfx/audio/sfx_rongzhuang.mp3"
+  },
+  "sfx_shanmenbuqing": {
+    "bytes": 7984,
+    "src": "extra-vfx/audio/sfx_shanmenbuqing.mp3"
+  },
+  "sfx_shield": {
+    "bytes": 41421,
+    "src": "extra-vfx/audio/sfx_shield.mp3"
+  },
+  "sfx_shiwei": {
+    "bytes": 20105,
+    "src": "extra-vfx/audio/sfx_shiwei.mp3"
+  },
+  "sfx_shoumenfei": {
+    "bytes": 14671,
+    "src": "extra-vfx/audio/sfx_shoumenfei.mp3"
+  },
+  "sfx_shuangcai": {
+    "bytes": 16343,
+    "src": "extra-vfx/audio/sfx_shuangcai.mp3"
+  },
+  "sfx_shuangxi": {
+    "bytes": 7148,
+    "src": "extra-vfx/audio/sfx_shuangxi.mp3"
+  },
+  "sfx_shuijian": {
+    "bytes": 5894,
+    "src": "extra-vfx/audio/sfx_shuijian.mp3"
+  },
+  "sfx_shuzhang": {
+    "bytes": 5476,
+    "src": "extra-vfx/audio/sfx_shuzhang.mp3"
+  },
+  "sfx_suohou": {
+    "bytes": 8820,
+    "src": "extra-vfx/audio/sfx_suohou.mp3"
+  },
+  "sfx_suoyu": {
+    "bytes": 16761,
+    "src": "extra-vfx/audio/sfx_suoyu.mp3"
+  },
+  "sfx_taijiao": {
+    "bytes": 5058,
+    "src": "extra-vfx/audio/sfx_taijiao.mp3"
+  },
+  "sfx_tengbian": {
+    "bytes": 5058,
+    "src": "extra-vfx/audio/sfx_tengbian.mp3"
+  },
+  "sfx_tongjiao": {
+    "bytes": 6312,
+    "src": "extra-vfx/audio/sfx_tongjiao.mp3"
+  },
+  "sfx_tuohuochong": {
+    "bytes": 19687,
+    "src": "extra-vfx/audio/sfx_tuohuochong.mp3"
+  },
+  "sfx_tuowei": {
+    "bytes": 7148,
+    "src": "extra-vfx/audio/sfx_tuowei.mp3"
+  },
+  "sfx_wanmu": {
+    "bytes": 20105,
+    "src": "extra-vfx/audio/sfx_wanmu.mp3"
+  },
+  "sfx_wantengqiu": {
+    "bytes": 20523,
+    "src": "extra-vfx/audio/sfx_wantengqiu.mp3"
+  },
+  "sfx_wenjian": {
+    "bytes": 13417,
+    "src": "extra-vfx/audio/sfx_wenjian.mp3"
+  },
+  "sfx_wenzhen": {
+    "bytes": 4640,
+    "src": "extra-vfx/audio/sfx_wenzhen.mp3"
+  },
+  "sfx_wuyingsha": {
+    "bytes": 18433,
+    "src": "extra-vfx/audio/sfx_wuyingsha.mp3"
+  },
+  "sfx_xiangren": {
+    "bytes": 5058,
+    "src": "extra-vfx/audio/sfx_xiangren.mp3"
+  },
+  "sfx_xianzhen": {
+    "bytes": 13417,
+    "src": "extra-vfx/audio/sfx_xianzhen.mp3"
+  },
+  "sfx_xiechao_hit1": {
+    "bytes": 11327,
+    "src": "extra-vfx/audio/sfx_xiechao_hit1.mp3"
+  },
+  "sfx_xiechao_hit2": {
+    "bytes": 13417,
+    "src": "extra-vfx/audio/sfx_xiechao_hit2.mp3"
+  },
+  "sfx_yandun": {
+    "bytes": 17179,
+    "src": "extra-vfx/audio/sfx_yandun.mp3"
+  },
+  "sfx_yanta": {
+    "bytes": 7566,
+    "src": "extra-vfx/audio/sfx_yanta.mp3"
+  },
+  "sfx_yanyu": {
+    "bytes": 7984,
+    "src": "extra-vfx/audio/sfx_yanyu.mp3"
+  },
+  "sfx_yaodunzhen": {
+    "bytes": 23030,
+    "src": "extra-vfx/audio/sfx_yaodunzhen.mp3"
+  },
+  "sfx_yaoren": {
+    "bytes": 5058,
+    "src": "extra-vfx/audio/sfx_yaoren.mp3"
+  },
+  "sfx_yaozhen": {
+    "bytes": 4222,
+    "src": "extra-vfx/audio/sfx_yaozhen.mp3"
+  },
+  "sfx_yingci": {
+    "bytes": 5476,
+    "src": "extra-vfx/audio/sfx_yingci.mp3"
+  },
+  "sfx_zhaixing": {
+    "bytes": 5476,
+    "src": "extra-vfx/audio/sfx_zhaixing.mp3"
+  },
+  "sfx_zhanguan": {
+    "bytes": 10910,
+    "src": "extra-vfx/audio/sfx_zhanguan.mp3"
+  },
+  "sfx_zhendi": {
+    "bytes": 11745,
+    "src": "extra-vfx/audio/sfx_zhendi.mp3"
+  },
+  "sfx_zhenmen": {
+    "bytes": 13835,
+    "src": "extra-vfx/audio/sfx_zhenmen.mp3"
+  },
+  "sfx_zhenyue": {
+    "bytes": 21776,
+    "src": "extra-vfx/audio/sfx_zhenyue.mp3"
+  },
+  "sfx_zongyue": {
+    "bytes": 17597,
+    "src": "extra-vfx/audio/sfx_zongyue.mp3"
+  }
+}

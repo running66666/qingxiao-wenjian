@@ -1,0 +1,289 @@
+青霄问剑 · 音频鸣谢
+
+日期：2026-11-24（Asia/Shanghai）
+
+本游戏使用的两首配乐按知识共享署名 3.0（CC BY 3.0）许可使用。使用前未另行取得作者单独授权或额外书面许可。许可以各作品官方页面及其选用的 Creative Commons 文本为准。下列署名、来源与实际修改说明须予以保留。本页不是法律意见，也不构成权利担保。
+
+————————————————
+宗门配乐（bgm_home）
+————————————————
+原标题：Sunrise in the Dynasty
+作者：Yottabyte1024（OpenGameArt 账号名，页面未另给真名）
+来源页：https://opengameart.org/content/sunrise-in-the-dynasty
+许可：CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）
+许可正文副本：licenses/CC-BY-3.0-legalcode.txt
+
+修改说明：在用户已听的 0:00–0:25 窗口内截取 6.525–24.979 秒作为循环（主体 17.454 秒，并以 23.979–24.979 秒与 6.525–7.525 秒做 1.000 秒等功率交叉淡化）；响度增益 -4.3 dB；导出为 WAV / MP3 / OGG。未改变音高或速度。因此该循环不含原曲开头约 0:00–0:06.525。
+
+建议署名：
+Sunrise in the Dynasty by Yottabyte1024, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Source: https://opengameart.org/content/sunrise-in-the-dynasty Changes: loop excerpt 6.525–24.979s (17.454s body + 1.000s equal-power crossfade using 23.979–24.979 against 6.525–7.525); loudness gain -4.3 dB; exported to WAV / MP3 / OGG. No pitch or speed change.
+
+————————————————
+战斗配乐（bgm_battle）
+————————————————
+原标题：Samurai Nights
+作者：Majadroid（包内 INFO.txt 写 Maik Hoffmann）
+来源页：https://opengameart.org/content/samurai-nights
+许可：CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）
+许可正文副本：licenses/CC-BY-3.0-legalcode.txt
+包内说明：用 LMMS 制作。这是作曲/音源制作，不是从其他游戏提取的原声，也不应写成现场演奏录音。
+
+修改说明：在用户已听的 Demo 0:08–0:33 窗口内截取 21.015–32.796 秒作为循环（主体 10.710 秒，并以 31.725–32.796 秒与 21.015–22.086 秒做 1.071 秒等功率交叉淡化）；响度增益 -6.6 dB；导出为 WAV / MP3 / OGG。未改变音高或速度。因此该循环不含 Demo 约 8.000–21.015 秒的偏静/铺垫部分。
+
+建议署名：
+Samurai Nights by Majadroid (Maik Hoffmann), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Source: https://opengameart.org/content/samurai-nights Changes: loop excerpt 21.015–32.796s of Samurai-Nights-Demo (10.710s body + 1.071s equal-power crossfade using 31.725–32.796 against 21.015–22.086); loudness gain -6.6 dB; exported to WAV / MP3 / OGG. No pitch or speed change.
+
+————————————————
+战斗音效（四条，delivery-v2 未改波形）
+————————————————
+原始素材名称：20 Sword Sound Effects (Attacks and Clashes)
+作者：StarNinjas
+来源页：https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes
+许可：CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）
+许可正文副本：licenses/CC0-1.0-legalcode.txt
+
+说明：四条已审音效为剑斩（sfx_sword_slash）、刀击（sfx_saber_hit）、格挡（sfx_block）、受击（sfx_hit）。这些是刀械相碰录音的剪辑分层，不是某一种剑、刀或人体受击的现场录音。辅助噪声为短瞬态，不主导。
+
+————————————————
+最终12条音效（2026-11-24 15:00 Asia/Shanghai 批准接入，珍为A版）
+————————————————
+青霄问剑 remaining-sfx-delivery-v2 音频署名与许可
+本包 12 条均已由用户确认。封装时未再改声音。请将下列署名写入游戏中文「音频鸣谢」，并与 delivery-v2 中已审配乐的署名并列，但不要把不同作品、作者或许可版本写成一条。
+
+特别说明（合并署名时不可混淆）：
+- 本包治疗、护盾为 JC Sounds《Fantasy SFX Pack Vol 1》，许可是 CC-BY 4.0，必须署名、保留许可说明并注明修改。许可正文见 licenses/CC-BY-4.0-legalcode.txt。
+- 已审宗门 / 战斗配乐在 delivery-v2，不属于本包：Sunrise in the Dynasty（Yottabyte1024）与 Samurai Nights（Majadroid / Maik Hoffmann），许可是 CC-BY 3.0。二者作者、曲名、许可版本都与 JC Sounds 的 CC-BY 4.0 不同，鸣谢中请分条列出，不要合并成同一句或同一许可。
+- 本包其余条目为 CC0。Spring Spring《10 Fanfares》来源页虽同时列出 CC-BY 3.0 等，本包选用 CC0 1.0，不要把它写成与配乐相同的 CC-BY 3.0 使用方式。
+
+================================================================
+一、CC-BY 4.0（必须准确署名）
+
+JC Sounds — Fantasy SFX Pack Vol 1
+许可：CC-BY 4.0（https://creativecommons.org/licenses/by/4.0/）
+页面：https://opengameart.org/content/jc-sounds-fantasy-sfx-pack-vol-1
+官方包：https://opengameart.org/sites/default/files/fantasy_sfx_pack_vol_1.7z
+作者：JC Sounds
+- sfx_heal：Single_Fantasy SFX Pack Vol 1_Healing Chime_01.wav
+  修改：按约 −42 dB 门限裁掉首尾近静音，淡入淡出，增益至约 −10 dBTP。封装阶段未再改。
+- sfx_shield：Single_Fantasy SFX Pack Vol 1_Magic Shield_Activation_01.wav
+  修改：同上，增益至约 −8 dBTP。封装阶段未再改。
+
+建议单独措辞：
+  治疗与护盾音效改编自 JC Sounds《Fantasy SFX Pack Vol 1》，按 CC-BY 4.0 使用。
+
+================================================================
+二、CC0 1.0
+
+1. Kenney Vleugels (www.kenney.nl)
+许可：CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）
+包内文本允许个人与商业项目使用；署名非强制，建议保留。
+- sfx_ui_click：click2.wav，出自「51 UI sound effects」
+  https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks
+- sfx_reward：confirmation_004.ogg，出自 Interface Sounds (1.0)
+  https://opengameart.org/content/interface-sounds
+- sfx_formation_place：dropLeather.ogg，出自「50 RPG sound effects」
+  https://opengameart.org/content/50-rpg-sound-effects
+- sfx_askling_incense 辅层：cloth2.ogg，同一 RPG 包。
+- sfx_reveal_bao 辅层：pluck_002.ogg；sfx_reveal_zhen（A 版）与宝揭晓还用到 confirmation_004 / confirmation_001，均出自 Interface Sounds。
+- sfx_ui_deny：error_003.ogg，出自 Interface Sounds。
+- sfx_defeat：jingles_HIT04.ogg，出自「85 short music jingles」
+  https://opengameart.org/content/85-short-music-jingles
+
+2. Spring Spring — 10 Fanfares
+许可：来源页提供 CC-BY 3.0、CC-BY-SA 3.0、OGA-BY 3.0、CC0；本包选用 CC0 1.0。
+页面：https://opengameart.org/content/10-fanfares
+官方文件：https://opengameart.org/sites/default/files/10%20fanfares_0.ogg
+- sfx_victory：截取约 20.58–24.86 秒完整短句（F3）。
+- sfx_reveal_zhen（A 版）华彩：另截约 6.86 秒起的 F2a 乐句开头约 1.15 秒，与胜利所用 F3 不是同一句。
+
+3. qubodup — Flare ignition
+许可：CC0 1.0
+页面：https://opengameart.org/content/flare-ignition
+官方文件：https://opengameart.org/sites/default/files/ignition.flac
+- sfx_askling_incense 主层。作者说明为自录火柴点燃声经加速与归一化，不是香火现场同期声。
+
+4. PWL — Bell dings/chimes
+许可：CC0 1.0
+页面：https://opengameart.org/content/bell-dingschimes
+- sfx_reveal_ling：bell_ding2.wav。
+- sfx_reveal_bao：bell_ding3.wav 为主，叠较低 pluck_002。
+- sfx_reveal_zhen（A 版）：bell_ding3 正向为揭晓重点；其衰减段倒放作约 0.45 秒蓄势；再叠较低 confirmation_004 与 F2a 华彩。封装阶段未再改。
+
+建议 CC0 部分措辞（可与上列 CC-BY 4.0 分条并列）：
+  部分音效使用了 Kenney Vleugels（www.kenney.nl）的 CC0 素材。
+  胜利号角节选自 Spring Spring 的《10 Fanfares》（选用 CC0）；珍品揭晓华彩取自同一作品的另一乐句。
+  点香主层改编自 qubodup 的 Flare ignition（CC0）。
+  揭晓铃音改编自 PWL 的 Bell dings/chimes（CC0）。
+
+原许可文本见 licenses/。配乐 CC-BY 3.0 许可正文在 delivery-v2，不在本包音频中。
+
+许可正文随包：/audio/approved/remaining-sfx-delivery-v2-c710b8a9/licenses/。
+早期程序合成 drafts-v1 / sfx-addon-v1 仍不是批准正式项；sfx_hit / sfx_block 继续闲置。
+
+用户确认的是本轮曲风和循环试听，不能等同目标端已验证。浏览器或微信中 MP3 循环是否出现接缝，须在挂接后的目标环境听验。本模块的内存测试不能证明真实听感或微信循环，也不能宣布已经无缝。
+
+————————————————
+装备强化成功专属音（2026-11-25 04:21 Asia/Shanghai 试听后批准）
+————————————————
+仅enhanceItem成功分支；没有随机失败机制，不新增失败音或规则。
+作者：Kenney Vleugels（www.kenney.nl）；许可：CC0 1.0。
+许可页：https://creativecommons.org/publicdomain/zero/1.0/
+法律文本：licenses/CC0-1.0-legalcode.txt
+CC0 允许商用、修改、再分发；不强制署名。仍建议在游戏中文「音频鸣谢」中保留 Kenney / www.kenney.nl。
+
+1. metalClick.ogg
+   作品：50 RPG sound effects
+   作者：Kenney Vleugels
+   来源：https://opengameart.org/content/50-rpg-sound-effects
+   许可：CC0 1.0（包内 license.txt 同上）
+   修改：只截取约 0.072–0.200 秒的第一次敲击（原文件约 0.27 秒处还有第二次）；4ms 淡入、30ms 淡出；作为强化声的前部敲击层。未改变音高或播放速度。
+
+2. confirmation_002.ogg
+   作品：Interface Sounds (1.0)
+   作者：Kenney（www.kenney.nl）
+   来源：https://opengameart.org/content/interface-sounds
+   许可：CC0 1.0（包内 License.txt，标注 2020-02-11）
+   修改：相对敲击层 −6 dB，延迟 80ms 叠入；约 50ms 淡出；参与主文件最终音量（真峰值 −7.5 dBTP）。未改变音高或播放速度。
+
+本条没有使用已审剑斩/刀击，没有复制珍揭晓 A 版，也没有使用已用于领取成功的 confirmation_004。
+
+许可正文随包：/audio/approved/enhance-success-v1-27c639f5/licenses/CC0-1.0-legalcode.txt
+
+————————————————
+裂甲吼 / 金猊破军（skill-vfx-sfx-delivery-v1，2026-11-25 15:27 Asia/Shanghai 批准离线音色）
+————————————————
+仅离线音色批准，不等于视觉形态或实机听验通过。本条只覆盖已接入运行的两支金猊音效，与配乐的 CC BY 3.0、治疗/护盾 JC Sounds 的 CC-BY 4.0 分列，不合并许可。
+裂甲吼、金猊破军音效改编自 rubberduck 在 OpenGameArt 发布的 CC0 生物与破裂音效。口声加滤波的设计音，不是动物现场录音。
+作者：rubberduck（https://opengameart.org/users/rubberduck）
+许可：CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）
+法律文本：/audio/approved/skill-vfx-sfx-delivery-v1-26a604a8/licenses/CC0-1.0-legalcode.txt
+
+1. sfx_jinni_roar（裂甲吼，jinni-active）
+   作品：《80 CC0 creature SFX》roar_02；《75 CC0 breaking / falling / hit sfx》bfh1_hit_02
+   来源：https://opengameart.org/content/80-cc0-creature-sfx
+         https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+
+2. sfx_jinni_pojun（金猊破军，jinni-ult）
+   作品：《80 CC0 creature SFX》monster_07；《75 CC0 breaking / falling / hit sfx》bfh1_breaking_02
+   来源同上。
+
+回春 sfx_heal、铁壁 sfx_shield 不重封装，署名仍见 remaining-sfx-delivery-v2。问剑、封海仅入库待审，未进入运行播放路径。
+
+————————————————
+破绽 / 一剑千里（skill-vfx-sfx-batch5-delivery-v1，2026-11-25 用户批准离线音色）
+————————————————
+仅离线音色批准，不等于实机听验通过。本条只覆盖新制两条：破绽 sfx_pozhan、一剑千里 sfx_qianli。许可为 CC0 1.0，可自愿署名 artisticdude、rubberduck、StarNinjas，与配乐的 CC BY 3.0、治疗/护盾 JC Sounds 的 CC-BY 4.0 分列，不合并。
+法律文本：/audio/approved/skill-vfx-sfx-batch5-delivery-v1-ccd0c6c3/licenses/CC0-1.0-legalcode.txt
+
+横刀立复用已审 sfx_shield，百草回生复用已审 sfx_heal，无新文件、不替换采样。二者仍属 JC Sounds《Fantasy SFX Pack Vol 1》CC-BY 4.0，署名见 remaining-sfx-delivery-v2，不与本批 CC0 或配乐 CC BY 3.0 合并。回春、铁壁起播与采样不因本批复用而改。
+
+————————————————
+问剑式 / 封海（early delivery-v1 运行文件，视觉门槛 2026-11-25 解除后接入）
+————————————————
+上一段仍记录入库当时「仅入库待审」。本段是门槛解除后的接入说明，不改写上一段史实。
+仅离线音色批准，不等于实机听验通过。运行 MP3 与 early delivery-v1 听审包逐字节一致，未重打。
+问剑式按短窗原命中 249 ms 起播（start = max(0, 249/倍率 − 330)），封海按短窗原施加 166 ms 起播；都不采用早期交接里按 2 秒重映射的 170/333 候选表。
+许可为 CC0 1.0，可自愿署名，与配乐的 CC BY 3.0、治疗/护盾 JC Sounds 的 CC-BY 4.0 分列，不合并。
+法律文本：/audio/approved/skill-vfx-sfx-delivery-v1-26a604a8/licenses/CC0-1.0-legalcode.txt
+
+————————————————
+震地 / 烈山斩（skill-vfx-sfx-batch6-delivery-v1，视觉门槛解除后接入）
+————————————————
+仅离线音色批准，不等于实机听验通过。沿用已核旧包，未重打。本条只覆盖新制两条：震地 sfx_zhendi、烈山斩 sfx_lieshan。许可为 CC0 1.0，可自愿署名 artisticdude、rubberduck、StarNinjas。
+清心、甘露、盟心复用已审 sfx_heal，无新文件。盟心按短窗施加 166 ms 起播，清心/甘露按已审治疗复用表 333/167/83。三者仍属 JC Sounds《Fantasy SFX Pack Vol 1》CC-BY 4.0，署名见 remaining-sfx-delivery-v2，不与本批 CC0 或配乐 CC BY 3.0 合并。
+法律文本：/audio/approved/skill-vfx-sfx-batch6-delivery-v1-2fd41bcf/licenses/CC0-1.0-legalcode.txt
+
+————————————————
+锁喉 / 无影杀 / 迷烟 / 暗香袭（skill-vfx-sfx-batch7-delivery-v1，视觉门槛解除后接入）
+————————————————
+仅离线音色批准，不等于实机听验通过。沿用已核旧包，未重打。许可为 CC0 1.0，可自愿署名 artisticdude、Kenney Vleugels、StarNinjas、JaggedStone。本批未复用治疗或护盾，不在本条署 JC Sounds。与配乐 CC BY 3.0 分列，不合并。
+法律文本：/audio/approved/skill-vfx-sfx-batch7-delivery-v1-3fa4fab1/licenses/CC0-1.0-legalcode.txt
+
+————————————————
+回锋刺 / 霜裁 / 千霜（skill-vfx-sfx-batch8-delivery-v1，视觉门槛解除后接入）
+————————————————
+仅离线音色批准，不等于实机听验通过。沿用已核旧包，未重打。新制三条许可为 CC0 1.0，可自愿署名 rubberduck、StarNinjas、artisticdude。
+守锋复用已审 sfx_shield，无新文件、不接入未采用的 sfx_shoufeng。护盾声仍属 JC Sounds《Fantasy SFX Pack Vol 1》CC-BY 4.0，署名见 remaining-sfx-delivery-v2，不与本批 CC0 或配乐 CC BY 3.0 合并。
+法律文本：/audio/approved/skill-vfx-sfx-batch8-delivery-v1-4dc9c6d5/licenses/CC0-1.0-legalcode.txt
+
+————————————————
+斩关 / 破阵刀 / 红妆令（skill-vfx-sfx-batch9-delivery-v1，2026-11-25 17:33 Asia/Shanghai 核验后接入）
+————————————————
+仅离线音色批准，不等于实机听验通过。运行文件与第九批正式交接 zip 听审包逐字节一致。许可为 CC0 1.0，可自愿署名 artisticdude、rubberduck、StarNinjas、Kenney Vleugels、JaggedStone。
+红妆令只用 sfx_hongzhuangling，不叠治疗/护盾对照，因此本条不署 JC Sounds。与配乐 CC BY 3.0 分列，不合并。
+固本、药盾阵本轮只接视觉，不接入第十批或任何对照声。
+法律文本：/audio/approved/skill-vfx-sfx-batch9-delivery-v1-d50d294c/licenses/CC0-1.0-legalcode.txt
+
+
+————————————————
+固本 / 药盾阵（skill-vfx-sfx-batch10-delivery-v1，画面已接后补声）
+————————————————
+上一段仍记录「本轮只接视觉」。本段是听审采用主串烧新声后的补接说明，不改写上一段史实。
+仅离线音色批准，不等于实机听验通过。运行 MP3 与第十批正式交接 zip / 听审包逐字节一致，未重打。不接未进主串烧的治疗/护盾对照，同窗不叠两层。
+许可为 CC0 1.0，可自愿署名 Kenney Vleugels、rubberduck、JaggedStone。与配乐 CC BY 3.0 分列，不合并。本条不署 JC Sounds。
+法律文本：/audio/approved/skill-vfx-sfx-batch10-delivery-v1-deab182a/licenses/CC0-1.0-legalcode.txt
+
+————————————————
+毒汤 / 萝烟（skill-vfx-sfx-batch11-delivery-v1）
+————————————————
+仅离线音色批准，不等于实机听验通过。运行 MP3 与第十一批正式交接 zip / 听审包逐字节一致，未重打。不为破甲、迟滞或灼烧另叠声。萝烟六井共窗一声。
+许可为 CC0 1.0，可自愿署名 Kenney Vleugels、rubberduck。与配乐 CC BY 3.0 分列，不合并。本条不署 JC Sounds。
+法律文本：/audio/approved/skill-vfx-sfx-batch11-delivery-v1-458b572f/licenses/CC0-1.0-legalcode.txt
+
+————————————————
+绝息（skill-vfx-sfx-batch12-delivery-v1）
+————————————————
+仅离线音色批准，不等于实机听验通过。听审卡实际答案是「用新声」。运行 MP3 与第十二批正式交接 zip / 听审包逐字节一致，未重打。不复用封海，不为封绝持续另叠声。
+许可为 CC0 1.0，可自愿署名 Kenney Vleugels、rubberduck。与配乐 CC BY 3.0 分列，不合并。本条不署 JC Sounds。
+法律文本：/audio/approved/skill-vfx-sfx-batch12-delivery-v1-786be411/licenses/CC0-1.0-legalcode.txt
+
+
+————————————————
+连射 / 穿杨 / 春生 / 万木回春 / 寒潮 / 蛟吟 / 焚天 / 鸾火 / 岩盾 / 镇岳 / 锁羽 / 金羽裂空 / 开山抵 / 裂阵顶 / 金毒刺 / 蝎潮 / 缠枝 / 万藤囚（skill-vfx-sfx-batch13 至 batch21-delivery-v1）
+————————————————
+仅离线音色批准，不等于实机听验通过。运行 MP3 与第十三至二十一批正式交接 zip / 听审包逐字节一致，未重打。第十三批运行文件仍在 warehouse/pending-visual/，视觉门槛已解除。连射、蝎潮各用两条可独立起播的短文件。金羽裂空起播 163/0/0。金线蝎技能 ID 是 xie-active / xie-ult。不为文字、制敌、迟滞、破甲、灼烧、嘲讽或破盾另叠声。不接入翠羽猿「纵跃」「穿林」。
+许可为 CC0 1.0，可自愿署名 rubberduck 等（见各包 CREDITS / SOURCES）。与配乐 CC BY 3.0 分列，不合并。本条不署 JC Sounds。
+法律文本：/audio/approved/skill-vfx-sfx-batch13-delivery-v1-ffdad284/licenses/CC0-1.0-legalcode.txt
+
+————————————————
+纵跃 / 穿林 / 负木 / 古木成垣 / 涤尘 / 寒潭涌（skill-vfx-sfx-batch22 至 batch24-delivery-v1）
+————————————————
+仅离线音色批准，不等于实机听验通过。运行 MP3 与第二十二至二十四批正式交接 zip / 听审包逐字节一致，未重打。穿林两条短文件可独立起播，起播 298/48/0 与 1000/334/0，按本包 t3/t8，不套连射、蝎潮或连锋。不为文字、嘲讽或解控另叠声。潮声鳌「负渊」「潮甲」本篇只接视觉、不接线声音。未接入霜魄狐。
+许可为 CC0 1.0，可自愿署名 rubberduck 等（见各包 CREDITS / SOURCES）。与配乐 CC BY 3.0 分列，不合并。本条不署 JC Sounds。
+法律文本：/audio/approved/skill-vfx-sfx-batch22-delivery-v1-c5252009/licenses/CC0-1.0-legalcode.txt
+
+————————————————
+负渊 / 潮甲 / 凝霜 / 冰魄（skill-vfx-sfx-batch25 与 batch26-delivery-v1）
+————————————————
+上一段仍记录「负渊」「潮甲」当时只接视觉、不接线声音。本段是听审采用主串烧新声后的补接说明，不改写上一段史实。焚城、裂焰撕本篇只接视觉，不接线声音。未接入熔岩牛。
+仅离线音色批准，不等于实机听验通过。运行 MP3 与第二十五、二十六批正式交接 zip / 听审包逐字节一致，未重打。负渊、潮甲只罩自身 A4，一口井一声，不为嘲讽另叠声。凝霜、冰魄打同一口敌井，一口井一声，不为制敌或迟滞另叠声。
+许可为 CC0 1.0，可自愿署名 rubberduck（负渊 / 潮甲），以及 bart、ignasd（凝霜 / 冰魄）。与配乐 CC BY 3.0 分列，不合并。本条不署 JC Sounds。
+法律文本：/audio/approved/skill-vfx-sfx-batch25-delivery-v1-bcf53090/licenses/CC0-1.0-legalcode.txt
+
+
+————————————————
+焚城 / 裂焰撕 / 驮火冲 / 熔岩踏（skill-vfx-sfx-batch27 与 batch28-delivery-v1）
+————————————————
+上一段仍记录「焚城」「裂焰撕」当时只接视觉、不接线声音，以及未接入熔岩牛。本段是听审采用主串烧新声后的补接与首次接入说明，不改写上一段史实。焚城、裂焰撕只补正式配声，不重接画面。丹火鸦「燎羽」「火雨」仍未接入。连锋仍无声。
+仅离线音色批准，不等于实机听验通过。运行 MP3 与第二十七、二十八批正式交接 zip / 听审包逐字节一致，未重打。焚城、裂焰撕仍是单体一口井一声；驮火冲前排单体一口敌井一声，熔岩踏前排 E1–E3 同一窗同一拍共用一声。自身护盾不另开一声，不为灼烧另叠声。裂焰撕起播 164/0/0，其余三条 167/0/0。正字「驮火冲」首字是 U+9A6E，禁止写成「马火冲」（马 U+9A6C，错字）。不要把「裂焰撕」写成「烈焰撕」。
+许可为 CC0 1.0，可自愿署名 diligentcircle、themightyglider、antumdeluge、spring-spring 与 rubberduck（焚城 / 裂焰撕），以及 rubberduck（驮火冲 / 熔岩踏）。与配乐 CC BY 3.0 分列，不合并。本条不署 JC Sounds。
+法律文本：/audio/approved/skill-vfx-sfx-batch27-delivery-v1-0d3079e3/licenses/CC0-1.0-legalcode.txt
+
+
+
+————————————————
+燎羽 / 火雨 / 镇门 / 石威 / 陷阵 / 沉沙 / 裂岳 / 地裂 / 守门吠 / 看山（skill-vfx-sfx-batch29 至 batch33-delivery-v1）
+————————————————
+上一段仍记录丹火鸦「燎羽」「火雨」当时仍未接入，以及连锋仍无声。本段是听审采用各卡主选项新声后的首次接入说明，不改写上一段史实。连锋仍无声，双击子锚仍待补。
+仅离线音色批准，不等于实机听验通过。运行 MP3 与第二十九至三十三批正式交接 zip / 听审包逐字节一致，未重打。燎羽是主目标加身旁溅射，演示主目标打 E2，同一拍共用一声；火雨是敌全体 E1–E6 同一窗同一拍共用一声，不要做成整屏。镇门、石威都只罩同列 A1 与 A4，同一窗同一拍共用一声，石威不为嘲讽另叠声。陷阵是单体敌人，演示打 E1，一口井一声；沉沙是前排 E1–E3 同一窗同一拍共用一声。裂岳是主目标加身旁溅射，演示主目标打 E2，同一拍共用一声；地裂是前排 E1–E3 同一窗同一拍共用一声。守门吠只罩 A4，一口井一声，没有嘲讽；看山是友方 A1–A6 同一窗同一拍共用一声。看山 WAV 时长 1.604 s，4x 尾音可能与下一招重叠，留给接入后实机听验。十条起播均为 167/0/0。正字「燎羽」燎是 U+71CE，禁止写成「燮羽」或「燕羽」。目标用语是「身旁溅射」。青嶂犬称号与被动都叫「守麓」，不要发明圆满招。
+许可为 CC0 1.0，可自愿署名 bart、rubberduck（燎羽 / 火雨），rubberduck（镇门 / 石威、陷阵 / 沉沙、裂岳 / 地裂、守门吠 / 看山）。与配乐 CC BY 3.0 分列，不合并。本条不署 JC Sounds。
+法律文本：/audio/approved/skill-vfx-sfx-batch29-delivery-v1-73061812/licenses/CC0-1.0-legalcode.txt
+
+————————————————
+点锋 / 药针 / 露华 / 影刺 / 香刃 / 裂口 / 温针 / 药刃 / 点脉 / 飞星 / 金爪 / 苔角 / 水箭 / 焰羽 / 俯冲 / 铜角 / 金针 / 藤鞭 / 摘星 / 树掌 / 清涟 / 霜息 / 焚爪 / 熔撞 / 火星 / 拖尾 / 岩踏 / 破军啸 / 春回 / 潮门 / 燎原 / 山门不倾 / 撕咬（basic-and-destiny-delivery-v1）
+————————————————
+仅离线音色批准，不等于实机听验通过。运行 MP3 与 basic-and-destiny-delivery-v1 / 听审包逐字节一致，未重编码、未变速变调。未选定的三首 BGM 候选不进本包，不替换《Sunrise in the Dynasty》《Samurai Nights》。
+27 记专声普攻按听审假定 1x 命中 0.500 秒起播（start = max(0, 0.500/倍率 − 文件量峰偏移)），该 0.500 秒不是正式视觉锁。焰羽、火星、岩踏若带溅射或邻位，同一招共用一声。灵契追击走对应灵宠普攻同一条 SFX。青嶂犬「撕咬」接 sfx_pet_bite，不用 sfx_hit 去顶；起播对齐当前 2 秒撕咬视觉命中（第 2 拍），不用文件量峰 0.075 秒当咬合点。
+五记本命在已有战斗效果达成时立刻起播（start = 0），一场一次，不替换触发它们的那招已审技能或绝技声：破军金猊「破军啸」、青梧灵鹿「春回」、玄水蛟「潮门」、赤焰鸾「燎原」、镇岳玄龟「山门不倾」。不接入被动（含苏晚青「药香」、顾长空「同门守」、青嶂犬「守麓」）、圆满数值与潮声鳌「叠壳」、已有刀剑普声、龟息 / 鳌钳 / 石立通用护盾声，以及敌方专用。
+许可为 CC0 1.0，可自愿署名 rubberduck、Kenney Vleugels（www.kenney.nl）、diligentcircle、themightyglider、antumdeluge、spring-spring。与配乐 CC BY 3.0 分列，不合并。本条不署 JC Sounds。撕咬沿用 pet-bite-delivery-v1 正式文件。
+法律文本：音频交接 basic-and-destiny-delivery-v1/licenses/CC0-1.0-legalcode.txt

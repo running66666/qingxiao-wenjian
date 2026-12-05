@@ -1,0 +1,2314 @@
+{
+  "fontSha256": "61519fb9bdda4a1a3aa02a12cbb76c2ef897ce879775d7ea2265d0a65fe54d16",
+  "records": {
+    "title": {
+      "x": 284,
+      "baseline_y": 103,
+      "tracking": 8,
+      "offset_y": 0,
+      "role": "title",
+      "size": 72,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.6,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        178,
+        24,
+        542,
+        132
+      ],
+      "digit_offset_y": 0
+    },
+    "chip": {
+      "x": 298,
+      "baseline_y": 180,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "chip",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.1,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        252,
+        151,
+        476,
+        200
+      ],
+      "digit_offset_y": 0
+    },
+    "label-field-0": {
+      "x": 125,
+      "baseline_y": 491,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "label-field-0",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        82,
+        467,
+        214,
+        507
+      ],
+      "digit_offset_y": 0
+    },
+    "label-field-1": {
+      "x": 343,
+      "baseline_y": 491,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "label-field-1",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        300,
+        467,
+        432,
+        507
+      ],
+      "digit_offset_y": 0
+    },
+    "label-field-2": {
+      "x": 561,
+      "baseline_y": 491,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "label-field-2",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        518,
+        467,
+        650,
+        507
+      ],
+      "digit_offset_y": 0
+    },
+    "label-field-3": {
+      "x": 125,
+      "baseline_y": 838,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "label-field-3",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        82,
+        814,
+        214,
+        854
+      ],
+      "digit_offset_y": 0
+    },
+    "label-field-4": {
+      "x": 343,
+      "baseline_y": 838,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "label-field-4",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        300,
+        814,
+        432,
+        854
+      ],
+      "digit_offset_y": 0
+    },
+    "label-field-5": {
+      "x": 561,
+      "baseline_y": 838,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "label-field-5",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        518,
+        814,
+        650,
+        854
+      ],
+      "digit_offset_y": 0
+    },
+    "label-bench-0": {
+      "x": 113,
+      "baseline_y": 1086,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "label-bench-0",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        82,
+        1062,
+        214,
+        1102
+      ],
+      "digit_offset_y": 0
+    },
+    "label-bench-1": {
+      "x": 331,
+      "baseline_y": 1086,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "label-bench-1",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        300,
+        1062,
+        432,
+        1102
+      ],
+      "digit_offset_y": 0
+    },
+    "label-bench-2": {
+      "x": 549,
+      "baseline_y": 1086,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "label-bench-2",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        518,
+        1062,
+        650,
+        1102
+      ],
+      "digit_offset_y": 0
+    },
+    "unit-name-field-0": {
+      "x": 114,
+      "baseline_y": 425,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "unit-name-field-0",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        75,
+        403,
+        222,
+        435
+      ],
+      "digit_offset_y": 0
+    },
+    "unit-name-field-1": {
+      "x": 332,
+      "baseline_y": 425,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "unit-name-field-1",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        293,
+        403,
+        440,
+        435
+      ],
+      "digit_offset_y": 0
+    },
+    "unit-name-field-2": {
+      "x": 550,
+      "baseline_y": 425,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "unit-name-field-2",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        511,
+        403,
+        658,
+        435
+      ],
+      "digit_offset_y": 0
+    },
+    "unit-name-field-3": {
+      "x": 114,
+      "baseline_y": 772,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "unit-name-field-3",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        75,
+        750,
+        222,
+        782
+      ],
+      "digit_offset_y": 0
+    },
+    "empty-field-4": {
+      "x": 328,
+      "baseline_y": 691,
+      "tracking": 6,
+      "offset_y": 0,
+      "role": "empty-field-4",
+      "size": 36,
+      "color": [
+        32,
+        24,
+        18,
+        255
+      ],
+      "stroke": 0.2,
+      "stroke_fill": [
+        32,
+        24,
+        18,
+        255
+      ],
+      "box": [
+        293,
+        575,
+        440,
+        786
+      ],
+      "digit_offset_y": 0
+    },
+    "empty-field-5": {
+      "x": 546,
+      "baseline_y": 691,
+      "tracking": 6,
+      "offset_y": 0,
+      "role": "empty-field-5",
+      "size": 36,
+      "color": [
+        32,
+        24,
+        18,
+        255
+      ],
+      "stroke": 0.2,
+      "stroke_fill": [
+        32,
+        24,
+        18,
+        255
+      ],
+      "box": [
+        511,
+        575,
+        658,
+        786
+      ],
+      "digit_offset_y": 0
+    },
+    "empty-bench-0": {
+      "x": 114,
+      "baseline_y": 982,
+      "tracking": 6,
+      "offset_y": 0,
+      "role": "empty-bench-0",
+      "size": 32,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        75,
+        912,
+        222,
+        1040
+      ],
+      "digit_offset_y": 0
+    },
+    "empty-bench-1": {
+      "x": 332,
+      "baseline_y": 982,
+      "tracking": 6,
+      "offset_y": 0,
+      "role": "empty-bench-1",
+      "size": 32,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        293,
+        912,
+        440,
+        1040
+      ],
+      "digit_offset_y": 0
+    },
+    "empty-bench-2": {
+      "x": 550,
+      "baseline_y": 982,
+      "tracking": 6,
+      "offset_y": 0,
+      "role": "empty-bench-2",
+      "size": 32,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        511,
+        912,
+        658,
+        1040
+      ],
+      "digit_offset_y": 0
+    },
+    "bond-title": {
+      "x": 295,
+      "baseline_y": 1161,
+      "tracking": 6,
+      "offset_y": 0,
+      "role": "bond-title",
+      "size": 30,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.2,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        92,
+        1126,
+        636,
+        1176
+      ],
+      "digit_offset_y": 0
+    },
+    "bond-current": {
+      "x": 230,
+      "baseline_y": 1216,
+      "tracking": 4,
+      "offset_y": 0,
+      "role": "bond-current",
+      "size": 30,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.2,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        100,
+        1178,
+        628,
+        1240
+      ],
+      "digit_offset_y": 0
+    },
+    "cap-line:0": {
+      "x": 112,
+      "baseline_y": 1364,
+      "tracking": 1,
+      "offset_y": 0,
+      "role": "cap-line:0",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        76,
+        1318,
+        644,
+        1425
+      ],
+      "digit_offset_y": 0
+    },
+    "cap-line:1": {
+      "x": 130,
+      "baseline_y": 1392,
+      "tracking": 1,
+      "offset_y": 0,
+      "role": "cap-line:1",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        76,
+        1318,
+        644,
+        1425
+      ],
+      "digit_offset_y": 0
+    },
+    "btn-recommend": {
+      "x": 149,
+      "baseline_y": 1501,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "btn-recommend",
+      "size": 28,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        68,
+        1453,
+        348,
+        1533
+      ],
+      "digit_offset_y": 0
+    },
+    "btn-withdraw": {
+      "x": 483,
+      "baseline_y": 1500,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "btn-withdraw",
+      "size": 28,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        372,
+        1457,
+        652,
+        1529
+      ],
+      "digit_offset_y": 0
+    },
+    "hint:0": {
+      "x": 48,
+      "baseline_y": 1571,
+      "tracking": 1,
+      "offset_y": 0,
+      "role": "hint:0",
+      "size": 20,
+      "color": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "stroke": 0.4,
+      "stroke_fill": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "box": [
+        48,
+        1549,
+        672,
+        1645
+      ],
+      "digit_offset_y": 0
+    },
+    "hint:1": {
+      "x": 48,
+      "baseline_y": 1599,
+      "tracking": 1,
+      "offset_y": 0,
+      "role": "hint:1",
+      "size": 20,
+      "color": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "stroke": 0.4,
+      "stroke_fill": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "box": [
+        48,
+        1549,
+        672,
+        1645
+      ],
+      "digit_offset_y": 0
+    },
+    "hint:2": {
+      "x": 48,
+      "baseline_y": 1627,
+      "tracking": 1,
+      "offset_y": 0,
+      "role": "hint:2",
+      "size": 20,
+      "color": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "stroke": 0.4,
+      "stroke_fill": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "box": [
+        48,
+        1549,
+        672,
+        1645
+      ],
+      "digit_offset_y": 0
+    },
+    "bond-howto:0": {
+      "x": 222,
+      "baseline_y": 1719,
+      "tracking": 1,
+      "offset_y": 0,
+      "role": "bond-howto:0",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        76,
+        1673,
+        644,
+        1780
+      ],
+      "digit_offset_y": 0
+    },
+    "bond-howto:1": {
+      "x": 200,
+      "baseline_y": 1747,
+      "tracking": 1,
+      "offset_y": 0,
+      "role": "bond-howto:1",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        76,
+        1673,
+        644,
+        1780
+      ],
+      "digit_offset_y": 0
+    },
+    "tactic-title": {
+      "x": 260,
+      "baseline_y": 1858,
+      "tracking": 4,
+      "offset_y": 0,
+      "role": "tactic-title",
+      "size": 30,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.1,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        68,
+        1830,
+        652,
+        1870
+      ],
+      "digit_offset_y": 0
+    },
+    "tactic-hint:0": {
+      "x": 68,
+      "baseline_y": 1892,
+      "tracking": 1,
+      "offset_y": 0,
+      "role": "tactic-hint:0",
+      "size": 18,
+      "color": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "stroke": 0.4,
+      "stroke_fill": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "box": [
+        68,
+        1874,
+        652,
+        1936
+      ],
+      "digit_offset_y": 0
+    },
+    "tactic-hint:1": {
+      "x": 68,
+      "baseline_y": 1916,
+      "tracking": 1,
+      "offset_y": 0,
+      "role": "tactic-hint:1",
+      "size": 18,
+      "color": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "stroke": 0.4,
+      "stroke_fill": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "box": [
+        68,
+        1874,
+        652,
+        1936
+      ],
+      "digit_offset_y": 0
+    },
+    "h3-order": {
+      "x": 306,
+      "baseline_y": 1962,
+      "tracking": 4,
+      "offset_y": 0,
+      "role": "h3-order",
+      "size": 24,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        68,
+        1942,
+        652,
+        1970
+      ],
+      "digit_offset_y": 0
+    },
+    "skill-0": {
+      "x": 72,
+      "baseline_y": 2014,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "skill-0",
+      "size": 24,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        68,
+        1974,
+        652,
+        2038
+      ],
+      "digit_offset_y": 0
+    },
+    "btn-up-0": {
+      "x": 415,
+      "baseline_y": 2012,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "btn-up-0",
+      "size": 22,
+      "color": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "box": [
+        370,
+        1976,
+        506,
+        2036
+      ],
+      "digit_offset_y": 0
+    },
+    "btn-down-0": {
+      "x": 561,
+      "baseline_y": 2012,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "btn-down-0",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        516,
+        1976,
+        652,
+        2036
+      ],
+      "digit_offset_y": 0
+    },
+    "skill-1": {
+      "x": 72,
+      "baseline_y": 2082,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "skill-1",
+      "size": 24,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        68,
+        2042,
+        652,
+        2106
+      ],
+      "digit_offset_y": 0
+    },
+    "btn-up-1": {
+      "x": 415,
+      "baseline_y": 2080,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "btn-up-1",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        370,
+        2044,
+        506,
+        2104
+      ],
+      "digit_offset_y": 0
+    },
+    "btn-down-1": {
+      "x": 561,
+      "baseline_y": 2080,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "btn-down-1",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        516,
+        2044,
+        652,
+        2104
+      ],
+      "digit_offset_y": 0
+    },
+    "skill-2": {
+      "x": 72,
+      "baseline_y": 2150,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "skill-2",
+      "size": 24,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        68,
+        2110,
+        652,
+        2174
+      ],
+      "digit_offset_y": 0
+    },
+    "btn-up-2": {
+      "x": 415,
+      "baseline_y": 2148,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "btn-up-2",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        370,
+        2112,
+        506,
+        2172
+      ],
+      "digit_offset_y": 0
+    },
+    "btn-down-2": {
+      "x": 561,
+      "baseline_y": 2148,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "btn-down-2",
+      "size": 22,
+      "color": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "box": [
+        516,
+        2112,
+        652,
+        2172
+      ],
+      "digit_offset_y": 0
+    },
+    "h3-strategy": {
+      "x": 334,
+      "baseline_y": 2202,
+      "tracking": 4,
+      "offset_y": 0,
+      "role": "h3-strategy",
+      "size": 24,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        68,
+        2182,
+        652,
+        2210
+      ],
+      "digit_offset_y": 0
+    },
+    "strategy-残血优先": {
+      "x": 205,
+      "baseline_y": 2250,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "strategy-残血优先",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        152,
+        2214,
+        352,
+        2274
+      ],
+      "digit_offset_y": 0
+    },
+    "strategy-高伤优先": {
+      "x": 421,
+      "baseline_y": 2250,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "strategy-高伤优先",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        368,
+        2214,
+        568,
+        2274
+      ],
+      "digit_offset_y": 0
+    },
+    "strategy-后排优先": {
+      "x": 205,
+      "baseline_y": 2320,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "strategy-后排优先",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        152,
+        2284,
+        352,
+        2344
+      ],
+      "digit_offset_y": 0
+    },
+    "strategy-护契优先": {
+      "x": 421,
+      "baseline_y": 2320,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "strategy-护契优先",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        368,
+        2284,
+        568,
+        2344
+      ],
+      "digit_offset_y": 0
+    },
+    "h3-sub": {
+      "x": 306,
+      "baseline_y": 2374,
+      "tracking": 4,
+      "offset_y": 0,
+      "role": "h3-sub",
+      "size": 24,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        68,
+        2354,
+        652,
+        2382
+      ],
+      "digit_offset_y": 0
+    },
+    "sub-气血低于三成": {
+      "x": 190,
+      "baseline_y": 2422,
+      "tracking": 1,
+      "offset_y": 0,
+      "role": "sub-气血低于三成",
+      "size": 20,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        152,
+        2386,
+        352,
+        2446
+      ],
+      "digit_offset_y": 0
+    },
+    "sub-受控满两回合": {
+      "x": 406,
+      "baseline_y": 2422,
+      "tracking": 1,
+      "offset_y": 0,
+      "role": "sub-受控满两回合",
+      "size": 20,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        368,
+        2386,
+        568,
+        2446
+      ],
+      "digit_offset_y": 0
+    },
+    "sub-不自动换人": {
+      "x": 200,
+      "baseline_y": 2492,
+      "tracking": 1,
+      "offset_y": 0,
+      "role": "sub-不自动换人",
+      "size": 20,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        152,
+        2456,
+        352,
+        2516
+      ],
+      "digit_offset_y": 0
+    },
+    "tactic-foot:0": {
+      "x": 68,
+      "baseline_y": 2542,
+      "tracking": 1,
+      "offset_y": 0,
+      "role": "tactic-foot:0",
+      "size": 18,
+      "color": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "stroke": 0.4,
+      "stroke_fill": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "box": [
+        68,
+        2526,
+        652,
+        2568
+      ],
+      "digit_offset_y": 0
+    },
+    "h2-waiting": {
+      "x": 312,
+      "baseline_y": 2657,
+      "tracking": 6,
+      "offset_y": 0,
+      "role": "h2-waiting",
+      "size": 28,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 1.0,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        40,
+        2632,
+        680,
+        2668
+      ],
+      "digit_offset_y": 0,
+      "r4_shift_y": 24
+    },
+    "waiting-empty": {
+      "x": 277,
+      "baseline_y": 2688,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "waiting-empty",
+      "size": 22,
+      "color": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "stroke": 0.5,
+      "stroke_fill": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "box": [
+        60,
+        2653,
+        660,
+        2717
+      ],
+      "digit_offset_y": 0,
+      "r4_shift_y": 9
+    },
+    "tray-name": {
+      "x": 109,
+      "baseline_y": 2118,
+      "tracking": 2,
+      "offset_y": 0,
+      "role": "tray-name-tie-wushuang",
+      "size": 22,
+      "color": [
+        240,
+        212,
+        162,
+        255
+      ],
+      "stroke": 0.8,
+      "stroke_fill": [
+        186,
+        148,
+        88,
+        255
+      ],
+      "box": [
+        52,
+        2100,
+        236,
+        2128
+      ],
+      "digit_offset_y": 0
+    },
+    "tray-sect": {
+      "x": 110,
+      "baseline_y": 2142,
+      "tracking": 1,
+      "offset_y": 0,
+      "role": "tray-sect-tie-wushuang",
+      "size": 16,
+      "color": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "stroke": 0.4,
+      "stroke_fill": [
+        198,
+        180,
+        150,
+        255
+      ],
+      "box": [
+        52,
+        2126,
+        236,
+        2156
+      ],
+      "digit_offset_y": 0
+    }
+  },
+  "slots": {
+    "canvas_cabinet": [
+      720,
+      1280
+    ],
+    "canvas_full": [
+      720,
+      2736
+    ],
+    "preview_full_scale": "width 430, height = round(H * 430/720)",
+    "preview_first_screen": [
+      430,
+      764
+    ],
+    "coord_space": "720x2736, boxes [x0,y0,x1,y1) half-open; cabinet occupies y=0..1280",
+    "field_count": 6,
+    "bench_count": 3,
+    "field_wells": [
+      {
+        "id": "field-0",
+        "area": "field",
+        "index": 0,
+        "label": "前左",
+        "well": [
+          75,
+          228,
+          222,
+          439
+        ]
+      },
+      {
+        "id": "field-1",
+        "area": "field",
+        "index": 1,
+        "label": "前中",
+        "well": [
+          293,
+          228,
+          440,
+          439
+        ]
+      },
+      {
+        "id": "field-2",
+        "area": "field",
+        "index": 2,
+        "label": "前右",
+        "well": [
+          511,
+          228,
+          658,
+          439
+        ]
+      },
+      {
+        "id": "field-3",
+        "area": "field",
+        "index": 3,
+        "label": "后左",
+        "well": [
+          75,
+          575,
+          222,
+          786
+        ]
+      },
+      {
+        "id": "field-4",
+        "area": "field",
+        "index": 4,
+        "label": "后中",
+        "well": [
+          293,
+          575,
+          440,
+          786
+        ]
+      },
+      {
+        "id": "field-5",
+        "area": "field",
+        "index": 5,
+        "label": "后右",
+        "well": [
+          511,
+          575,
+          658,
+          786
+        ]
+      }
+    ],
+    "bench_wells": [
+      {
+        "id": "bench-0",
+        "area": "bench",
+        "index": 0,
+        "label": "替补一",
+        "well": [
+          75,
+          912,
+          222,
+          1040
+        ]
+      },
+      {
+        "id": "bench-1",
+        "area": "bench",
+        "index": 1,
+        "label": "替补二",
+        "well": [
+          293,
+          912,
+          440,
+          1040
+        ]
+      },
+      {
+        "id": "bench-2",
+        "area": "bench",
+        "index": 2,
+        "label": "替补三",
+        "well": [
+          511,
+          912,
+          658,
+          1040
+        ]
+      }
+    ],
+    "label_boxes": {
+      "field-0": [
+        82,
+        467,
+        214,
+        507
+      ],
+      "field-1": [
+        300,
+        467,
+        432,
+        507
+      ],
+      "field-2": [
+        518,
+        467,
+        650,
+        507
+      ],
+      "field-3": [
+        82,
+        814,
+        214,
+        854
+      ],
+      "field-4": [
+        300,
+        814,
+        432,
+        854
+      ],
+      "field-5": [
+        518,
+        814,
+        650,
+        854
+      ],
+      "bench-0": [
+        82,
+        1062,
+        214,
+        1102
+      ],
+      "bench-1": [
+        300,
+        1062,
+        432,
+        1102
+      ],
+      "bench-2": [
+        518,
+        1062,
+        650,
+        1102
+      ]
+    },
+    "title_box": [
+      178,
+      20,
+      542,
+      136
+    ],
+    "chip_box": [
+      252,
+      150,
+      476,
+      202
+    ],
+    "bond_box": [
+      92,
+      1126,
+      636,
+      1248
+    ],
+    "aux": {
+      "cap_box": [
+        40,
+        1308,
+        680,
+        1435
+      ],
+      "recommend_box": [
+        68,
+        1453,
+        348,
+        1533
+      ],
+      "withdraw_box": [
+        372,
+        1457,
+        652,
+        1529
+      ],
+      "hint_box": [
+        48,
+        1549,
+        672,
+        1645
+      ],
+      "bond_help_box": [
+        40,
+        1663,
+        680,
+        1790
+      ],
+      "tactic_box": [
+        40,
+        1808,
+        680,
+        2586
+      ],
+      "waiting_box_s1": [
+        40,
+        2604,
+        680,
+        2716
+      ],
+      "waiting_box_s2": [
+        40,
+        1808,
+        680,
+        2184
+      ],
+      "tray_s2": [
+        {
+          "id": "tie-wushuang",
+          "box": [
+            44,
+            1856,
+            244,
+            2164
+          ],
+          "well": [
+            60,
+            1872,
+            228,
+            2096
+          ]
+        }
+      ],
+      "select_s1": [
+        27,
+        177,
+        262,
+        467
+      ],
+      "select_s2": [
+        27,
+        177,
+        262,
+        467
+      ],
+      "select_back_row": [
+        27,
+        556,
+        262,
+        846
+      ],
+      "select_bench_0": [
+        39,
+        872,
+        253,
+        1062
+      ],
+      "tactic_layout_s1": {
+        "box": [
+          40,
+          1808,
+          680,
+          2586
+        ],
+        "order_rows": [
+          {
+            "skill": "横刀立",
+            "row": [
+              68,
+              1974,
+              652,
+              2038
+            ],
+            "up": [
+              370,
+              1976,
+              506,
+              2036
+            ],
+            "down": [
+              516,
+              1976,
+              652,
+              2036
+            ],
+            "up_disabled": true,
+            "down_disabled": false
+          },
+          {
+            "skill": "铁壁",
+            "row": [
+              68,
+              2042,
+              652,
+              2106
+            ],
+            "up": [
+              370,
+              2044,
+              506,
+              2104
+            ],
+            "down": [
+              516,
+              2044,
+              652,
+              2104
+            ],
+            "up_disabled": false,
+            "down_disabled": false
+          },
+          {
+            "skill": "刀背",
+            "row": [
+              68,
+              2110,
+              652,
+              2174
+            ],
+            "up": [
+              370,
+              2112,
+              506,
+              2172
+            ],
+            "down": [
+              516,
+              2112,
+              652,
+              2172
+            ],
+            "up_disabled": false,
+            "down_disabled": true
+          }
+        ],
+        "strategies": [
+          {
+            "text": "残血优先",
+            "box": [
+              152,
+              2214,
+              352,
+              2274
+            ],
+            "on": false
+          },
+          {
+            "text": "高伤优先",
+            "box": [
+              368,
+              2214,
+              568,
+              2274
+            ],
+            "on": true
+          },
+          {
+            "text": "后排优先",
+            "box": [
+              152,
+              2284,
+              352,
+              2344
+            ],
+            "on": false
+          },
+          {
+            "text": "护契优先",
+            "box": [
+              368,
+              2284,
+              568,
+              2344
+            ],
+            "on": false
+          }
+        ],
+        "subs": [
+          {
+            "text": "气血低于三成",
+            "box": [
+              152,
+              2386,
+              352,
+              2446
+            ],
+            "on": true
+          },
+          {
+            "text": "受控满两回合",
+            "box": [
+              368,
+              2386,
+              568,
+              2446
+            ],
+            "on": false
+          },
+          {
+            "text": "不自动换人",
+            "box": [
+              152,
+              2456,
+              352,
+              2516
+            ],
+            "on": false
+          }
+        ]
+      }
+    },
+    "fixture": {
+      "kind": "fresh-recommend-fixture",
+      "not_a_save": true,
+      "source": "freshSave() applies recommendLines() on blankProgress(); currentTrialStage first unlocked uncleared = 山门试剑; trialCap field=4 bench=0; STARTER_DISCIPLES owned, beasts empty, bonds empty",
+      "field": [
+        "tie-wushuang",
+        "ling-qingqiu",
+        "su-wanqing",
+        "ye-wuhen",
+        null,
+        null
+      ],
+      "bench": [
+        null,
+        null,
+        null
+      ],
+      "default_selected": {
+        "area": "field",
+        "index": 0,
+        "unit": "tie-wushuang"
+      },
+      "after_withdraw_field_0": {
+        "field": [
+          null,
+          "ling-qingqiu",
+          "su-wanqing",
+          "ye-wuhen",
+          null,
+          null
+        ],
+        "waiting": [
+          "tie-wushuang"
+        ],
+        "selected": {
+          "area": "field",
+          "index": 0,
+          "unit": null
+        },
+        "withdraw_and_tactic": false
+      }
+    },
+    "waiting_title_r4": {
+      "title_shift_y": 24,
+      "empty_shift_y": 9,
+      "states": {
+        "fresh-recommend-selected-edit": {
+          "state": "fresh-recommend-selected-edit",
+          "changed_px": 3718,
+          "cabinet_changed_px": 0,
+          "aux_above_wait_changed_px": 0,
+          "changed_bbox": [
+            277,
+            2608,
+            432,
+            2690
+          ],
+          "title_box_old": [
+            310,
+            2604,
+            411,
+            2640
+          ],
+          "empty_box_old": [
+            273,
+            2655,
+            436,
+            2685
+          ],
+          "title_shift": 24,
+          "empty_shift": 9
+        },
+        "after-withdraw-tray": {
+          "state": "after-withdraw-tray",
+          "changed_px": 1987,
+          "cabinet_changed_px": 0,
+          "aux_above_wait_changed_px": 0,
+          "changed_bbox": [
+            314,
+            1812,
+            407,
+            1864
+          ],
+          "title_box_old": [
+            310,
+            1808,
+            411,
+            1844
+          ],
+          "empty_box_old": null,
+          "title_shift": 24,
+          "empty_shift": 0
+        },
+        "base-empty-slots": {
+          "state": "base-empty-slots",
+          "changed_px": 3718,
+          "cabinet_changed_px": 0,
+          "aux_above_wait_changed_px": 0,
+          "changed_bbox": [
+            277,
+            1812,
+            432,
+            1894
+          ],
+          "title_box_old": [
+            310,
+            1808,
+            411,
+            1844
+          ],
+          "empty_box_old": [
+            273,
+            1859,
+            436,
+            1889
+          ],
+          "title_shift": 24,
+          "empty_shift": 9
+        },
+        "back-row-selected": {
+          "state": "back-row-selected",
+          "changed_px": 3718,
+          "cabinet_changed_px": 0,
+          "aux_above_wait_changed_px": 0,
+          "changed_bbox": [
+            277,
+            1812,
+            432,
+            1894
+          ],
+          "title_box_old": [
+            310,
+            1808,
+            411,
+            1844
+          ],
+          "empty_box_old": [
+            273,
+            1859,
+            436,
+            1889
+          ],
+          "title_shift": 24,
+          "empty_shift": 9
+        },
+        "bench-selected-empty": {
+          "state": "bench-selected-empty",
+          "changed_px": 3718,
+          "cabinet_changed_px": 0,
+          "aux_above_wait_changed_px": 0,
+          "changed_bbox": [
+            277,
+            1812,
+            432,
+            1894
+          ],
+          "title_box_old": [
+            310,
+            1808,
+            411,
+            1844
+          ],
+          "empty_box_old": [
+            273,
+            1859,
+            436,
+            1889
+          ],
+          "title_shift": 24,
+          "empty_shift": 9
+        }
+      },
+      "fresh_title_baseline": 2657,
+      "withdraw_title_baseline": 1861,
+      "fresh_empty_baseline": 2688,
+      "note": "Wood shells and wait_box geometry unchanged; only live type was translated."
+    },
+    "select_frame_r5": {
+      "includes_position_plaque": false,
+      "closed_four_sides": true,
+      "unselected_glow": false,
+      "color": {
+        "antique": [
+          190,
+          152,
+          98,
+          255
+        ],
+        "light": [
+          206,
+          166,
+          112,
+          255
+        ],
+        "dark": [
+          92,
+          62,
+          32,
+          255
+        ],
+        "not_used": "typography gold 240,212,162 was too pale/white"
+      },
+      "outset": 8,
+      "width": 4,
+      "method": "Clip slot-frame silhouette at plaque_top - outset - width, THEN generate a closed morphological rim so the bottom bar is present. Hard-clip remainder at plaque top. Same geometry as r4 pad/origin.",
+      "root_cause_r4": "Rim was generated first, then pixels at/below the plaque were erased, which deleted the bottom connecting stroke (open U).",
+      "boxes": {
+        "fresh-recommend-selected-edit": [
+          27,
+          177,
+          262,
+          467
+        ],
+        "after-withdraw-tray": [
+          27,
+          177,
+          262,
+          467
+        ],
+        "back-row-selected": [
+          27,
+          524,
+          262,
+          814
+        ],
+        "bench-selected-empty": [
+          39,
+          872,
+          253,
+          1062
+        ]
+      }
+    }
+  },
+  "cabinet_spacing": "formation-cabinet-spacing-r6",
+  "cabinet_board": "/art/approved/formation-cabinet-spacing-r6/layers/board-empty-cabinet.png"
+}

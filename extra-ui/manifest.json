@@ -1,0 +1,1978 @@
+{
+  "beast-list-bg": {
+    "src": "extra-ui/img/beasts/list-bg.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 540,
+    "nativeH": 960,
+    "kind": "jpeg"
+  },
+  "beast-row-empty": {
+    "src": "extra-ui/img/beasts/row-empty.png",
+    "x": 0,
+    "y": 0,
+    "w": 536,
+    "h": 147,
+    "nativeW": 536,
+    "nativeH": 147,
+    "kind": "png"
+  },
+  "beast-rank-凡": {
+    "src": "extra-ui/img/beasts/rank-凡.png",
+    "x": 2,
+    "y": 2,
+    "w": 416,
+    "h": 176,
+    "nativeW": 80,
+    "nativeH": 34,
+    "kind": "png"
+  },
+  "beast-rank-灵": {
+    "src": "extra-ui/img/beasts/rank-灵.png",
+    "x": 2,
+    "y": 2,
+    "w": 416,
+    "h": 176,
+    "nativeW": 80,
+    "nativeH": 34,
+    "kind": "png"
+  },
+  "beast-rank-宝": {
+    "src": "extra-ui/img/beasts/rank-宝.png",
+    "x": 2,
+    "y": 2,
+    "w": 416,
+    "h": 176,
+    "nativeW": 80,
+    "nativeH": 34,
+    "kind": "png"
+  },
+  "beast-rank-珍": {
+    "src": "extra-ui/img/beasts/rank-珍.png",
+    "x": 2,
+    "y": 2,
+    "w": 416,
+    "h": 176,
+    "nativeW": 80,
+    "nativeH": 34,
+    "kind": "png"
+  },
+  "beast-stars-1": {
+    "src": "extra-ui/img/beasts/stars-1.png",
+    "x": 215,
+    "y": 23,
+    "w": 512,
+    "h": 128,
+    "nativeW": 512,
+    "nativeH": 128,
+    "kind": "png"
+  },
+  "beast-stars-2": {
+    "src": "extra-ui/img/beasts/stars-2.png",
+    "x": 169,
+    "y": 23,
+    "w": 512,
+    "h": 128,
+    "nativeW": 512,
+    "nativeH": 128,
+    "kind": "png"
+  },
+  "beast-stars-3": {
+    "src": "extra-ui/img/beasts/stars-3.png",
+    "x": 123,
+    "y": 23,
+    "w": 512,
+    "h": 128,
+    "nativeW": 512,
+    "nativeH": 128,
+    "kind": "png"
+  },
+  "beast-stars-4": {
+    "src": "extra-ui/img/beasts/stars-4.png",
+    "x": 77,
+    "y": 23,
+    "w": 512,
+    "h": 128,
+    "nativeW": 512,
+    "nativeH": 128,
+    "kind": "png"
+  },
+  "beast-stars-5": {
+    "src": "extra-ui/img/beasts/stars-5.png",
+    "x": 31,
+    "y": 23,
+    "w": 512,
+    "h": 128,
+    "nativeW": 512,
+    "nativeH": 128,
+    "kind": "png"
+  },
+  "beast-stars-blue-1": {
+    "src": "extra-ui/img/beasts/stars-blue-1.png",
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 80,
+    "nativeW": 80,
+    "nativeH": 80,
+    "kind": "png"
+  },
+  "beast-title": {
+    "src": "extra-ui/img/beasts/beast-title.png",
+    "x": 16,
+    "y": 11,
+    "w": 109,
+    "h": 52,
+    "nativeW": 109,
+    "nativeH": 52,
+    "kind": "png"
+  },
+  "beast-sub-1": {
+    "src": "extra-ui/img/beasts/beast-sub-1.png",
+    "x": 7,
+    "y": 7,
+    "w": 518,
+    "h": 28,
+    "nativeW": 518,
+    "nativeH": 28,
+    "kind": "png"
+  },
+  "beast-sub-2": {
+    "src": "extra-ui/img/beasts/beast-sub-2.png",
+    "x": 9,
+    "y": 7,
+    "w": 225,
+    "h": 28,
+    "nativeW": 225,
+    "nativeH": 28,
+    "kind": "png"
+  },
+  "beast-empty-1": {
+    "src": "extra-ui/img/beasts/beast-empty-1.png",
+    "x": 11,
+    "y": 8,
+    "w": 244,
+    "h": 28,
+    "nativeW": 244,
+    "nativeH": 28,
+    "kind": "png"
+  },
+  "beast-empty-2": {
+    "src": "extra-ui/img/beasts/beast-empty-2.png",
+    "x": 9,
+    "y": 8,
+    "w": 304,
+    "h": 28,
+    "nativeW": 304,
+    "nativeH": 28,
+    "kind": "png"
+  },
+  "beast-ask-btn": {
+    "src": "extra-ui/img/beasts/beast-ask-btn.png",
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 80,
+    "nativeW": 280,
+    "nativeH": 80,
+    "kind": "png"
+  },
+  "beast-ask-veil": {
+    "src": "extra-ui/img/beasts/ask-veil.png",
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 80,
+    "nativeW": 280,
+    "nativeH": 80,
+    "kind": "png"
+  },
+  "beast-ask-locked-text": {
+    "src": "extra-ui/img/beasts/ask-locked-text.png",
+    "x": 12,
+    "y": 9,
+    "w": 196,
+    "h": 31,
+    "nativeW": 196,
+    "nativeH": 31,
+    "kind": "png"
+  },
+  "beast-detail-chrome": {
+    "src": "extra-ui/img/beasts/detail-chrome.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 540,
+    "nativeH": 960,
+    "kind": "jpeg"
+  },
+  "beast-detail-header": {
+    "src": "extra-ui/img/beasts/detail-header.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 672,
+    "nativeW": 540,
+    "nativeH": 504,
+    "kind": "jpeg"
+  },
+  "beast-btn-primary": {
+    "src": "extra-ui/img/beasts/btn-primary.png",
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 80,
+    "nativeW": 280,
+    "nativeH": 80,
+    "kind": "png"
+  },
+  "beast-detail-back": {
+    "src": "extra-ui/img/beasts/detail-back.png",
+    "x": 16,
+    "y": 8,
+    "w": 164,
+    "h": 48,
+    "nativeW": 164,
+    "nativeH": 48,
+    "kind": "png"
+  },
+  "master-shell": {
+    "src": "extra-ui/img/master/shell.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 540,
+    "nativeH": 960,
+    "kind": "jpeg"
+  },
+  "master-title-plaque": {
+    "src": "extra-ui/img/master/title-plaque.png",
+    "x": 159,
+    "y": 117,
+    "w": 402,
+    "h": 102,
+    "nativeW": 402,
+    "nativeH": 102,
+    "kind": "png"
+  },
+  "master-back": {
+    "src": "extra-ui/img/master/back.png",
+    "x": 11,
+    "y": 13,
+    "w": 121,
+    "h": 61,
+    "nativeW": 121,
+    "nativeH": 61,
+    "kind": "png"
+  },
+  "master-paper": {
+    "src": "extra-ui/img/master/master-paper.png",
+    "x": 0,
+    "y": 0,
+    "w": 444,
+    "h": 242,
+    "nativeW": 444,
+    "nativeH": 242,
+    "kind": "png"
+  },
+  "master-paper-cultivation-short": {
+    "src": "extra-ui/img/master/master-paper-cultivation-short.png",
+    "x": 0,
+    "y": 0,
+    "w": 444,
+    "h": 170,
+    "nativeW": 444,
+    "nativeH": 170,
+    "kind": "png"
+  },
+  "master-heading": {
+    "src": "extra-ui/img/master/master-heading.png",
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 97,
+    "nativeW": 280,
+    "nativeH": 97,
+    "kind": "png"
+  },
+  "master-btn-gold": {
+    "src": "extra-ui/img/master/master-btn-gold.png",
+    "x": 0,
+    "y": 0,
+    "w": 420,
+    "h": 165,
+    "nativeW": 420,
+    "nativeH": 165,
+    "kind": "png"
+  },
+  "master-btn-dark": {
+    "src": "extra-ui/img/master/master-btn-dark.png",
+    "x": 0,
+    "y": 0,
+    "w": 420,
+    "h": 172,
+    "nativeW": 420,
+    "nativeH": 172,
+    "kind": "png"
+  },
+  "master-chip-idle": {
+    "src": "extra-ui/img/master/master-chip-idle.png",
+    "x": 0,
+    "y": 0,
+    "w": 400,
+    "h": 164,
+    "nativeW": 400,
+    "nativeH": 164,
+    "kind": "png"
+  },
+  "master-chip-selected": {
+    "src": "extra-ui/img/master/master-chip-selected.png",
+    "x": 0,
+    "y": 0,
+    "w": 400,
+    "h": 164,
+    "nativeW": 400,
+    "nativeH": 164,
+    "kind": "png"
+  },
+  "dispatch-header": {
+    "src": "extra-ui/img/dispatch/header.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 488,
+    "nativeW": 540,
+    "nativeH": 366,
+    "kind": "jpeg"
+  },
+  "dispatch-rail-left": {
+    "src": "extra-ui/img/dispatch/dispatch-rail-left.png",
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 340,
+    "nativeW": 48,
+    "nativeH": 340,
+    "kind": "png"
+  },
+  "dispatch-rail-right": {
+    "src": "extra-ui/img/dispatch/dispatch-rail-right.png",
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 340,
+    "nativeW": 48,
+    "nativeH": 340,
+    "kind": "png"
+  },
+  "dispatch-gap": {
+    "src": "extra-ui/img/dispatch/dispatch-gap.png",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 24,
+    "nativeW": 720,
+    "nativeH": 24,
+    "kind": "png"
+  },
+  "dispatch-btn-shell": {
+    "src": "extra-ui/img/dispatch/dispatch-btn-shell.png",
+    "x": 0,
+    "y": 0,
+    "w": 144,
+    "h": 93,
+    "nativeW": 144,
+    "nativeH": 77,
+    "kind": "png"
+  },
+  "dispatch-board": {
+    "src": "extra-ui/img/dispatch/board.png",
+    "x": 0,
+    "y": 0,
+    "w": 624,
+    "h": 456,
+    "nativeW": 624,
+    "nativeH": 456,
+    "kind": "png"
+  },
+  "dispatch-type-baicao-caiyao-description-1": {
+    "src": "extra-ui/img/dispatch/type/baicao-caiyao-description-1.png",
+    "x": 71,
+    "y": 93,
+    "w": 294,
+    "h": 33,
+    "nativeW": 294,
+    "nativeH": 33,
+    "kind": "png"
+  },
+  "dispatch-type-baicao-caiyao-description-2": {
+    "src": "extra-ui/img/dispatch/type/baicao-caiyao-description-2.png",
+    "x": 72,
+    "y": 135,
+    "w": 241,
+    "h": 32,
+    "nativeW": 241,
+    "nativeH": 32,
+    "kind": "png"
+  },
+  "dispatch-type-baicao-caiyao-idle-helper": {
+    "src": "extra-ui/img/dispatch/type/baicao-caiyao-idle-helper.png",
+    "x": 75,
+    "y": 367,
+    "w": 239,
+    "h": 27,
+    "nativeW": 239,
+    "nativeH": 27,
+    "kind": "png"
+  },
+  "dispatch-type-baicao-caiyao-need-label": {
+    "src": "extra-ui/img/dispatch/type/baicao-caiyao-need-label.png",
+    "x": 72,
+    "y": 194,
+    "w": 48,
+    "h": 27,
+    "nativeW": 48,
+    "nativeH": 27,
+    "kind": "png"
+  },
+  "dispatch-type-baicao-caiyao-need": {
+    "src": "extra-ui/img/dispatch/type/baicao-caiyao-need.png",
+    "x": 135,
+    "y": 192,
+    "w": 195,
+    "h": 29,
+    "nativeW": 195,
+    "nativeH": 29,
+    "kind": "png"
+  },
+  "dispatch-type-baicao-caiyao-reward-1": {
+    "src": "extra-ui/img/dispatch/type/baicao-caiyao-reward-1.png",
+    "x": 136,
+    "y": 242,
+    "w": 218,
+    "h": 29,
+    "nativeW": 218,
+    "nativeH": 29,
+    "kind": "png"
+  },
+  "dispatch-type-baicao-caiyao-reward-2": {
+    "src": "extra-ui/img/dispatch/type/baicao-caiyao-reward-2.png",
+    "x": 136,
+    "y": 282,
+    "w": 97,
+    "h": 29,
+    "nativeW": 97,
+    "nativeH": 29,
+    "kind": "png"
+  },
+  "dispatch-type-baicao-caiyao-reward-label": {
+    "src": "extra-ui/img/dispatch/type/baicao-caiyao-reward-label.png",
+    "x": 72,
+    "y": 244,
+    "w": 48,
+    "h": 26,
+    "nativeW": 48,
+    "nativeH": 26,
+    "kind": "png"
+  },
+  "dispatch-type-baicao-caiyao-status": {
+    "src": "extra-ui/img/dispatch/type/baicao-caiyao-status.png",
+    "x": 478,
+    "y": 50,
+    "w": 85,
+    "h": 24,
+    "nativeW": 85,
+    "nativeH": 24,
+    "kind": "png"
+  },
+  "dispatch-type-baicao-caiyao-time-label": {
+    "src": "extra-ui/img/dispatch/type/baicao-caiyao-time-label.png",
+    "x": 412,
+    "y": 194,
+    "w": 49,
+    "h": 26,
+    "nativeW": 49,
+    "nativeH": 26,
+    "kind": "png"
+  },
+  "dispatch-type-baicao-caiyao-time": {
+    "src": "extra-ui/img/dispatch/type/baicao-caiyao-time.png",
+    "x": 475,
+    "y": 193,
+    "w": 75,
+    "h": 27,
+    "nativeW": 75,
+    "nativeH": 27,
+    "kind": "png"
+  },
+  "dispatch-type-baicao-caiyao-title": {
+    "src": "extra-ui/img/dispatch/type/baicao-caiyao-title.png",
+    "x": 72,
+    "y": 40,
+    "w": 127,
+    "h": 36,
+    "nativeW": 127,
+    "nativeH": 36,
+    "kind": "png"
+  },
+  "dispatch-type-button-claim": {
+    "src": "extra-ui/img/dispatch/type/button-claim.png",
+    "x": 30,
+    "y": 27,
+    "w": 83,
+    "h": 38,
+    "nativeW": 83,
+    "nativeH": 38,
+    "kind": "png"
+  },
+  "dispatch-type-button-one-click": {
+    "src": "extra-ui/img/dispatch/type/button-one-click.png",
+    "x": 12,
+    "y": 26,
+    "w": 120,
+    "h": 39,
+    "nativeW": 120,
+    "nativeH": 39,
+    "kind": "png"
+  },
+  "dispatch-type-button-recall": {
+    "src": "extra-ui/img/dispatch/type/button-recall.png",
+    "x": 35,
+    "y": 29,
+    "w": 76,
+    "h": 35,
+    "nativeW": 76,
+    "nativeH": 35,
+    "kind": "png"
+  },
+  "dispatch-type-guanmo-lunjian-description-1": {
+    "src": "extra-ui/img/dispatch/type/guanmo-lunjian-description-1.png",
+    "x": 72,
+    "y": 93,
+    "w": 237,
+    "h": 33,
+    "nativeW": 237,
+    "nativeH": 33,
+    "kind": "png"
+  },
+  "dispatch-type-guanmo-lunjian-description-2": {
+    "src": "extra-ui/img/dispatch/type/guanmo-lunjian-description-2.png",
+    "x": 70,
+    "y": 135,
+    "w": 243,
+    "h": 32,
+    "nativeW": 243,
+    "nativeH": 32,
+    "kind": "png"
+  },
+  "dispatch-type-guanmo-lunjian-idle-helper": {
+    "src": "extra-ui/img/dispatch/type/guanmo-lunjian-idle-helper.png",
+    "x": 75,
+    "y": 367,
+    "w": 239,
+    "h": 27,
+    "nativeW": 239,
+    "nativeH": 27,
+    "kind": "png"
+  },
+  "dispatch-type-guanmo-lunjian-need-label": {
+    "src": "extra-ui/img/dispatch/type/guanmo-lunjian-need-label.png",
+    "x": 72,
+    "y": 194,
+    "w": 48,
+    "h": 27,
+    "nativeW": 48,
+    "nativeH": 27,
+    "kind": "png"
+  },
+  "dispatch-type-guanmo-lunjian-need": {
+    "src": "extra-ui/img/dispatch/type/guanmo-lunjian-need.png",
+    "x": 136,
+    "y": 192,
+    "w": 169,
+    "h": 29,
+    "nativeW": 169,
+    "nativeH": 29,
+    "kind": "png"
+  },
+  "dispatch-type-guanmo-lunjian-reward-1": {
+    "src": "extra-ui/img/dispatch/type/guanmo-lunjian-reward-1.png",
+    "x": 136,
+    "y": 243,
+    "w": 265,
+    "h": 28,
+    "nativeW": 265,
+    "nativeH": 28,
+    "kind": "png"
+  },
+  "dispatch-type-guanmo-lunjian-reward-2": {
+    "src": "extra-ui/img/dispatch/type/guanmo-lunjian-reward-2.png",
+    "x": 136,
+    "y": 283,
+    "w": 133,
+    "h": 28,
+    "nativeW": 133,
+    "nativeH": 28,
+    "kind": "png"
+  },
+  "dispatch-type-guanmo-lunjian-reward-label": {
+    "src": "extra-ui/img/dispatch/type/guanmo-lunjian-reward-label.png",
+    "x": 72,
+    "y": 244,
+    "w": 48,
+    "h": 26,
+    "nativeW": 48,
+    "nativeH": 26,
+    "kind": "png"
+  },
+  "dispatch-type-guanmo-lunjian-status": {
+    "src": "extra-ui/img/dispatch/type/guanmo-lunjian-status.png",
+    "x": 478,
+    "y": 50,
+    "w": 85,
+    "h": 24,
+    "nativeW": 85,
+    "nativeH": 24,
+    "kind": "png"
+  },
+  "dispatch-type-guanmo-lunjian-time-label": {
+    "src": "extra-ui/img/dispatch/type/guanmo-lunjian-time-label.png",
+    "x": 412,
+    "y": 194,
+    "w": 49,
+    "h": 26,
+    "nativeW": 49,
+    "nativeH": 26,
+    "kind": "png"
+  },
+  "dispatch-type-guanmo-lunjian-time": {
+    "src": "extra-ui/img/dispatch/type/guanmo-lunjian-time.png",
+    "x": 474,
+    "y": 193,
+    "w": 76,
+    "h": 27,
+    "nativeW": 76,
+    "nativeH": 27,
+    "kind": "png"
+  },
+  "dispatch-type-guanmo-lunjian-title": {
+    "src": "extra-ui/img/dispatch/type/guanmo-lunjian-title.png",
+    "x": 71,
+    "y": 39,
+    "w": 127,
+    "h": 37,
+    "nativeW": 127,
+    "nativeH": 37,
+    "kind": "png"
+  },
+  "dispatch-type-shanmen-xunye-description-1": {
+    "src": "extra-ui/img/dispatch/type/shanmen-xunye-description-1.png",
+    "x": 71,
+    "y": 93,
+    "w": 322,
+    "h": 32,
+    "nativeW": 322,
+    "nativeH": 32,
+    "kind": "png"
+  },
+  "dispatch-type-shanmen-xunye-description-2": {
+    "src": "extra-ui/img/dispatch/type/shanmen-xunye-description-2.png",
+    "x": 72,
+    "y": 135,
+    "w": 213,
+    "h": 33,
+    "nativeW": 213,
+    "nativeH": 33,
+    "kind": "png"
+  },
+  "dispatch-type-shanmen-xunye-idle-helper": {
+    "src": "extra-ui/img/dispatch/type/shanmen-xunye-idle-helper.png",
+    "x": 75,
+    "y": 367,
+    "w": 239,
+    "h": 27,
+    "nativeW": 239,
+    "nativeH": 27,
+    "kind": "png"
+  },
+  "dispatch-type-shanmen-xunye-need-label": {
+    "src": "extra-ui/img/dispatch/type/shanmen-xunye-need-label.png",
+    "x": 72,
+    "y": 194,
+    "w": 48,
+    "h": 27,
+    "nativeW": 48,
+    "nativeH": 27,
+    "kind": "png"
+  },
+  "dispatch-type-shanmen-xunye-need": {
+    "src": "extra-ui/img/dispatch/type/shanmen-xunye-need.png",
+    "x": 134,
+    "y": 192,
+    "w": 148,
+    "h": 29,
+    "nativeW": 148,
+    "nativeH": 29,
+    "kind": "png"
+  },
+  "dispatch-type-shanmen-xunye-reward-1": {
+    "src": "extra-ui/img/dispatch/type/shanmen-xunye-reward-1.png",
+    "x": 136,
+    "y": 242,
+    "w": 219,
+    "h": 29,
+    "nativeW": 219,
+    "nativeH": 29,
+    "kind": "png"
+  },
+  "dispatch-type-shanmen-xunye-reward-label": {
+    "src": "extra-ui/img/dispatch/type/shanmen-xunye-reward-label.png",
+    "x": 72,
+    "y": 244,
+    "w": 48,
+    "h": 26,
+    "nativeW": 48,
+    "nativeH": 26,
+    "kind": "png"
+  },
+  "dispatch-type-shanmen-xunye-status": {
+    "src": "extra-ui/img/dispatch/type/shanmen-xunye-status.png",
+    "x": 478,
+    "y": 50,
+    "w": 85,
+    "h": 24,
+    "nativeW": 85,
+    "nativeH": 24,
+    "kind": "png"
+  },
+  "dispatch-type-shanmen-xunye-time-label": {
+    "src": "extra-ui/img/dispatch/type/shanmen-xunye-time-label.png",
+    "x": 412,
+    "y": 194,
+    "w": 49,
+    "h": 26,
+    "nativeW": 49,
+    "nativeH": 26,
+    "kind": "png"
+  },
+  "dispatch-type-shanmen-xunye-time": {
+    "src": "extra-ui/img/dispatch/type/shanmen-xunye-time.png",
+    "x": 475,
+    "y": 193,
+    "w": 87,
+    "h": 27,
+    "nativeW": 87,
+    "nativeH": 27,
+    "kind": "png"
+  },
+  "dispatch-type-shanmen-xunye-title": {
+    "src": "extra-ui/img/dispatch/type/shanmen-xunye-title.png",
+    "x": 73,
+    "y": 39,
+    "w": 129,
+    "h": 36,
+    "nativeW": 129,
+    "nativeH": 36,
+    "kind": "png"
+  },
+  "dispatch-footer": {
+    "src": "extra-ui/img/dispatch/footer.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 30,
+    "nativeW": 540,
+    "nativeH": 22,
+    "kind": "jpeg"
+  },
+  "askling-altar": {
+    "src": "extra-ui/img/askling/altar.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 540,
+    "nativeH": 960,
+    "kind": "jpeg"
+  },
+  "trial05-bg": {
+    "src": "extra-ui/img/trial05/bg.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "jpeg"
+  },
+  "trial05-footer-wood": {
+    "src": "extra-ui/img/trial05/footer-wood.jpg",
+    "x": 0,
+    "y": 800,
+    "w": 720,
+    "h": 310,
+    "nativeW": 720,
+    "nativeH": 310,
+    "kind": "jpeg"
+  },
+  "trial05-back": {
+    "src": "extra-ui/img/trial05/back.png",
+    "x": 16,
+    "y": 28,
+    "w": 114,
+    "h": 72,
+    "nativeW": 114,
+    "nativeH": 72,
+    "kind": "png"
+  },
+  "trial05-row-idle": {
+    "src": "extra-ui/img/trial05/idle.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 672,
+    "h": 112,
+    "nativeW": 672,
+    "nativeH": 112,
+    "kind": "jpeg"
+  },
+  "trial05-row-selected": {
+    "src": "extra-ui/img/trial05/selected.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 672,
+    "h": 132,
+    "nativeW": 672,
+    "nativeH": 132,
+    "kind": "jpeg"
+  },
+  "trial05-chip": {
+    "src": "extra-ui/img/trial05/chip.png",
+    "x": 0,
+    "y": 0,
+    "w": 196,
+    "h": 43,
+    "nativeW": 196,
+    "nativeH": 43,
+    "kind": "png"
+  },
+  "trial05-battle": {
+    "src": "extra-ui/img/trial05/battle.png",
+    "x": 150,
+    "y": 1016,
+    "w": 420,
+    "h": 132,
+    "nativeW": 420,
+    "nativeH": 132,
+    "kind": "png"
+  },
+  "trial05-title": {
+    "src": "extra-ui/img/trial05/title.png",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "png"
+  },
+  "enhance-bg-default-all-on": {
+    "src": "extra-ui/img/enhance/enhance-bg-default-all-on.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "jpeg"
+  },
+  "enhance-bg-default-all-off": {
+    "src": "extra-ui/img/enhance/enhance-bg-default-all-off.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "jpeg"
+  },
+  "enhance-bg-overflow-all-on": {
+    "src": "extra-ui/img/enhance/enhance-bg-overflow-all-on.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "jpeg"
+  },
+  "enhance-bg-overflow-all-off": {
+    "src": "extra-ui/img/enhance/enhance-bg-overflow-all-off.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "jpeg"
+  },
+  "enhance-jade": {
+    "src": "extra-ui/img/enhance/enhance-jade.png",
+    "x": 76,
+    "y": -6,
+    "w": 356,
+    "h": 356,
+    "nativeW": 356,
+    "nativeH": 356,
+    "kind": "png"
+  },
+  "enhance-nameplate": {
+    "src": "extra-ui/img/enhance/enhance-nameplate.png",
+    "x": 131,
+    "y": 306,
+    "w": 247,
+    "h": 86,
+    "nativeW": 247,
+    "nativeH": 86,
+    "kind": "png"
+  },
+  "enhance-quality": {
+    "src": "extra-ui/img/enhance/enhance-quality.png",
+    "x": 173,
+    "y": 378,
+    "w": 163,
+    "h": 70,
+    "nativeW": 163,
+    "nativeH": 70,
+    "kind": "png"
+  },
+  "enhance-paper": {
+    "src": "extra-ui/img/enhance/enhance-paper.png",
+    "x": 0,
+    "y": 393,
+    "w": 506,
+    "h": 112,
+    "nativeW": 506,
+    "nativeH": 112,
+    "kind": "png"
+  },
+  "enhance-cost-frame1": {
+    "src": "extra-ui/img/enhance/enhance-cost-frame1.png",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "png"
+  },
+  "enhance-cost-frame2": {
+    "src": "extra-ui/img/enhance/enhance-cost-frame2.png",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "png"
+  },
+  "enhance-lingshi": {
+    "src": "extra-ui/img/enhance/enhance-lingshi.png",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "png"
+  },
+  "enhance-feedback-shell": {
+    "src": "extra-ui/img/enhance/enhance-feedback-shell.png",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "png"
+  },
+  "enhance-feedback-gold": {
+    "src": "extra-ui/img/enhance/enhance-feedback-gold.png",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "png"
+  },
+  "enhance-feedback-highlight": {
+    "src": "extra-ui/img/enhance/enhance-feedback-highlight.png",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "png"
+  },
+  "settings-shell": {
+    "src": "extra-ui/img/settings/shell.png",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "png"
+  },
+  "settings-components": {
+    "src": "extra-ui/img/settings/components.png",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "png"
+  },
+  "settings-type-fixed": {
+    "src": "extra-ui/img/settings/type-fixed.png",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "png"
+  },
+  "settings-reset-shell": {
+    "src": "extra-ui/img/settings/reset-shell.png",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "png"
+  },
+  "settings-reset-buttons": {
+    "src": "extra-ui/img/settings/reset-buttons.png",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "png"
+  },
+  "settings-reset-type": {
+    "src": "extra-ui/img/settings/reset-type.png",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "png"
+  },
+  "settings-slider-fill": {
+    "src": "extra-ui/img/settings/slider-fill.png",
+    "x": 0,
+    "y": 0,
+    "w": 270,
+    "h": 35,
+    "nativeW": 270,
+    "nativeH": 35,
+    "kind": "png"
+  },
+  "settings-slider-knob": {
+    "src": "extra-ui/img/settings/slider-knob.png",
+    "x": 0,
+    "y": 0,
+    "w": 40,
+    "h": 39,
+    "nativeW": 40,
+    "nativeH": 39,
+    "kind": "png"
+  },
+  "settings-input-slot": {
+    "src": "extra-ui/img/settings/input-slot.png",
+    "x": 210,
+    "y": 302,
+    "w": 220,
+    "h": 51,
+    "nativeW": 220,
+    "nativeH": 51,
+    "kind": "png"
+  },
+  "detail-popup-bio": {
+    "src": "extra-ui/img/settings/popup-bio.png",
+    "x": 50,
+    "y": 409,
+    "w": 620,
+    "h": 462,
+    "nativeW": 620,
+    "nativeH": 462,
+    "kind": "png"
+  },
+  "detail-btn-cancel": {
+    "src": "extra-ui/img/settings/btn-cancel.png",
+    "x": 0,
+    "y": 0,
+    "w": 216,
+    "h": 80,
+    "nativeW": 216,
+    "nativeH": 80,
+    "kind": "png"
+  },
+  "detail-btn-confirm": {
+    "src": "extra-ui/img/settings/btn-confirm.png",
+    "x": 0,
+    "y": 0,
+    "w": 216,
+    "h": 80,
+    "nativeW": 216,
+    "nativeH": 80,
+    "kind": "png"
+  },
+  "chapter-title-plaque-empty": {
+    "src": "extra-ui/img/trial-chapters/chapter-title-plaque-empty.png",
+    "x": 354,
+    "y": 0,
+    "w": 305,
+    "h": 51,
+    "nativeW": 305,
+    "nativeH": 51,
+    "kind": "png"
+  },
+  "icon-lock-gold": {
+    "src": "extra-ui/img/trial-chapters/icon-lock-gold.png",
+    "x": 328,
+    "y": 0,
+    "w": 58,
+    "h": 86,
+    "nativeW": 58,
+    "nativeH": 86,
+    "kind": "png"
+  },
+  "formation-card-tactic": {
+    "src": "extra-ui/img/formation/card-tactic-editor-empty.png",
+    "x": 0,
+    "y": 0,
+    "w": 640,
+    "h": 778,
+    "nativeW": 640,
+    "nativeH": 778,
+    "kind": "png"
+  },
+  "formation-chip-enemy-dir": {
+    "src": "extra-ui/img/formation/chip-enemy-dir-empty.png",
+    "x": 0,
+    "y": 0,
+    "w": 842,
+    "h": 186,
+    "nativeW": 842,
+    "nativeH": 186,
+    "kind": "png"
+  },
+  "formation-choice-on": {
+    "src": "extra-ui/img/formation/choice-on-frame.png",
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 60,
+    "nativeW": 200,
+    "nativeH": 60,
+    "kind": "png"
+  },
+  "formation-button-back-disabled": {
+    "src": "extra-ui/img/formation/button-back-disabled.png",
+    "x": 0,
+    "y": 0,
+    "w": 136,
+    "h": 60,
+    "nativeW": 136,
+    "nativeH": 60,
+    "kind": "png"
+  },
+  "settle-rank-fan": {
+    "src": "extra-ui/img/settle/rank-fan.png",
+    "x": 0,
+    "y": 0,
+    "w": 420,
+    "h": 180,
+    "nativeW": 420,
+    "nativeH": 180,
+    "kind": "png"
+  },
+  "settle-rank-ling": {
+    "src": "extra-ui/img/settle/rank-ling.png",
+    "x": 0,
+    "y": 0,
+    "w": 420,
+    "h": 180,
+    "nativeW": 420,
+    "nativeH": 180,
+    "kind": "png"
+  },
+  "settle-rank-bao": {
+    "src": "extra-ui/img/settle/rank-bao.png",
+    "x": 0,
+    "y": 0,
+    "w": 420,
+    "h": 180,
+    "nativeW": 420,
+    "nativeH": 180,
+    "kind": "png"
+  },
+  "settle-rank-zhen": {
+    "src": "extra-ui/img/settle/rank-zhen.png",
+    "x": 0,
+    "y": 0,
+    "w": 420,
+    "h": 180,
+    "nativeW": 420,
+    "nativeH": 180,
+    "kind": "png"
+  },
+  "btn-back-settle": {
+    "src": "extra-ui/img/settle/btn-back-settle.png",
+    "x": 0,
+    "y": 0,
+    "w": 942,
+    "h": 474,
+    "nativeW": 942,
+    "nativeH": 474,
+    "kind": "png"
+  },
+  "settle-nameplate-empty": {
+    "src": "extra-ui/img/settle/settle-nameplate-empty.png",
+    "x": 0,
+    "y": 0,
+    "w": 169,
+    "h": 40,
+    "nativeW": 169,
+    "nativeH": 40,
+    "kind": "png"
+  },
+  "home-cover-slot6-wood": {
+    "src": "extra-ui/img/home/10-cover-slot6-wood-patch.png",
+    "x": 576,
+    "y": 314,
+    "w": 104,
+    "h": 28,
+    "nativeW": 104,
+    "nativeH": 28,
+    "kind": "png"
+  },
+  "home-text-shijianling": {
+    "src": "extra-ui/img/home/20-text-shijianling-patch.png",
+    "x": 592,
+    "y": 313,
+    "w": 72,
+    "h": 28,
+    "nativeW": 72,
+    "nativeH": 28,
+    "kind": "png"
+  },
+  "help-btn-empty": {
+    "src": "extra-ui/img/help/btn-help-empty.png",
+    "x": 0,
+    "y": 0,
+    "w": 256,
+    "h": 256,
+    "nativeW": 256,
+    "nativeH": 256,
+    "kind": "png"
+  },
+  "help-popup-shell": {
+    "src": "extra-ui/img/help/popup-bio-empty.png",
+    "x": 0,
+    "y": 0,
+    "w": 620,
+    "h": 462,
+    "nativeW": 620,
+    "nativeH": 462,
+    "kind": "png"
+  },
+  "askling-icon-incense": {
+    "src": "extra-ui/img/askling/icon-wenling-incense.png",
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 72,
+    "nativeW": 72,
+    "nativeH": 72,
+    "kind": "png"
+  },
+  "askling-icon-soul-ling": {
+    "src": "extra-ui/img/askling/icon-soul-ling.png",
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 72,
+    "nativeW": 72,
+    "nativeH": 72,
+    "kind": "png"
+  },
+  "askling-icon-soul-bao": {
+    "src": "extra-ui/img/askling/icon-soul-bao.png",
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 72,
+    "nativeW": 72,
+    "nativeH": 72,
+    "kind": "png"
+  },
+  "askling-icon-soul-zhen": {
+    "src": "extra-ui/img/askling/icon-soul-zhen.png",
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 72,
+    "nativeW": 72,
+    "nativeH": 72,
+    "kind": "png"
+  },
+  "formation-tray-card": {
+    "src": "extra-ui/img/formation/tray-card-empty.png",
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 308,
+    "nativeW": 200,
+    "nativeH": 308,
+    "kind": "png"
+  },
+  "formation-aux-r4": {
+    "src": "extra-ui/img/formation/aux-r4.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 865,
+    "nativeW": 720,
+    "nativeH": 865,
+    "kind": "jpeg"
+  },
+  "trial05-banner-ch1": {
+    "src": "extra-ui/img/trial05/banner-ch1.jpg",
+    "x": 72,
+    "y": 235,
+    "w": 576,
+    "h": 269,
+    "nativeW": 576,
+    "nativeH": 269,
+    "kind": "jpeg"
+  },
+  "trial05-banner-ch2": {
+    "src": "extra-ui/img/trial05/banner-ch2.jpg",
+    "x": 72,
+    "y": 235,
+    "w": 576,
+    "h": 269,
+    "nativeW": 576,
+    "nativeH": 269,
+    "kind": "jpeg"
+  },
+  "trial05-banner-ch3": {
+    "src": "extra-ui/img/trial05/banner-ch3.jpg",
+    "x": 72,
+    "y": 235,
+    "w": 576,
+    "h": 269,
+    "nativeW": 576,
+    "nativeH": 269,
+    "kind": "jpeg"
+  },
+  "trial05-banner-ch4": {
+    "src": "extra-ui/img/trial05/banner-ch4.jpg",
+    "x": 72,
+    "y": 235,
+    "w": 576,
+    "h": 269,
+    "nativeW": 576,
+    "nativeH": 269,
+    "kind": "jpeg"
+  },
+  "trial05-banner-ch5": {
+    "src": "extra-ui/img/trial05/banner-ch5.jpg",
+    "x": 72,
+    "y": 235,
+    "w": 576,
+    "h": 269,
+    "nativeW": 576,
+    "nativeH": 269,
+    "kind": "jpeg"
+  },
+  "trial05-banner-ch6": {
+    "src": "extra-ui/img/trial05/banner-ch6.jpg",
+    "x": 72,
+    "y": 235,
+    "w": 576,
+    "h": 269,
+    "nativeW": 576,
+    "nativeH": 269,
+    "kind": "jpeg"
+  },
+  "trial05-opening-mask": {
+    "src": "extra-ui/img/trial05/opening-mask.png",
+    "x": 72,
+    "y": 235,
+    "w": 576,
+    "h": 269,
+    "nativeW": 576,
+    "nativeH": 269,
+    "kind": "png"
+  },
+  "skill-popup-shell": {
+    "src": "extra-ui/img/popups/skill-shell.jpg",
+    "x": 50,
+    "y": 120,
+    "w": 620,
+    "h": 618,
+    "nativeW": 620,
+    "nativeH": 618,
+    "kind": "jpeg"
+  },
+  "skill-popup-shell-alpha": {
+    "src": "extra-ui/img/popups/skill-shell-alpha.png",
+    "x": 50,
+    "y": 120,
+    "w": 620,
+    "h": 618,
+    "nativeW": 620,
+    "nativeH": 618,
+    "kind": "png"
+  },
+  "skill-popup-close": {
+    "src": "extra-ui/img/popups/btn-cancel-empty.png",
+    "x": 252,
+    "y": 638,
+    "w": 216,
+    "h": 80,
+    "nativeW": 216,
+    "nativeH": 80,
+    "kind": "png"
+  },
+  "beast-btn-star-up-empty": {
+    "src": "extra-ui/img/beasts/btn-star-up-empty-860.png",
+    "x": 0,
+    "y": 0,
+    "w": 140,
+    "h": 57,
+    "nativeW": 140,
+    "nativeH": 57,
+    "kind": "png"
+  },
+  "beast-btn-star-up-type": {
+    "src": "extra-ui/img/beasts/btn-star-up-type-860.png",
+    "x": 0,
+    "y": 0,
+    "w": 140,
+    "h": 57,
+    "nativeW": 140,
+    "nativeH": 57,
+    "kind": "png"
+  },
+  "beast-btn-arts-empty": {
+    "src": "extra-ui/img/beasts/btn-arts-empty-860.png",
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 57,
+    "nativeW": 200,
+    "nativeH": 57,
+    "kind": "png"
+  },
+  "beast-plaque-section": {
+    "src": "extra-ui/img/beasts/plaque-section-9s.png",
+    "x": 0,
+    "y": 0,
+    "w": 84,
+    "h": 72,
+    "nativeW": 84,
+    "nativeH": 72,
+    "kind": "png",
+    "capX": 18,
+    "capY": 14
+  },
+  "beast-plaque-skill": {
+    "src": "extra-ui/img/beasts/plaque-skill-9s.png",
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 50,
+    "nativeW": 76,
+    "nativeH": 50,
+    "kind": "png",
+    "capX": 18,
+    "capY": 14
+  },
+  "beast-plaque-bond-sel": {
+    "src": "extra-ui/img/beasts/plaque-bond-sel-9s.png",
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 52,
+    "nativeW": 96,
+    "nativeH": 52,
+    "kind": "png",
+    "capX": 24,
+    "capY": 14
+  },
+  "beast-detail-well-wood": {
+    "src": "extra-ui/img/beasts/detail-well-wood.jpg",
+    "x": 90.42,
+    "y": 728.37,
+    "w": 530.79,
+    "h": 351.63,
+    "nativeW": 540,
+    "nativeH": 358,
+    "kind": "jpeg"
+  },
+  "hall-bg": {
+    "src": "extra-ui/img/arena-hall/bg.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "jpeg"
+  },
+  "hall-rules-paper": {
+    "src": "extra-ui/img/arena-hall/rules-paper.jpg",
+    "x": 24,
+    "y": 194,
+    "w": 672,
+    "h": 134,
+    "nativeW": 672,
+    "nativeH": 134,
+    "kind": "jpeg"
+  },
+  "hall-btn-back": {
+    "src": "extra-ui/img/arena-hall/btn-back.png",
+    "x": 41,
+    "y": 59,
+    "w": 115,
+    "h": 58,
+    "nativeW": 115,
+    "nativeH": 58,
+    "kind": "png"
+  },
+  "hall-window-luoxia": {
+    "src": "extra-ui/img/arena-hall/window-luoxia.jpg",
+    "x": 56,
+    "y": 362,
+    "w": 292,
+    "h": 142,
+    "nativeW": 292,
+    "nativeH": 142,
+    "kind": "jpeg"
+  },
+  "hall-window-xuantie": {
+    "src": "extra-ui/img/arena-hall/window-xuantie.jpg",
+    "x": 56,
+    "y": 542,
+    "w": 292,
+    "h": 142,
+    "nativeW": 292,
+    "nativeH": 142,
+    "kind": "jpeg"
+  },
+  "hall-window-biluo": {
+    "src": "extra-ui/img/arena-hall/window-biluo.jpg",
+    "x": 56,
+    "y": 722,
+    "w": 292,
+    "h": 142,
+    "nativeW": 292,
+    "nativeH": 142,
+    "kind": "jpeg"
+  },
+  "hall-window-youming": {
+    "src": "extra-ui/img/arena-hall/window-youming.jpg",
+    "x": 56,
+    "y": 902,
+    "w": 292,
+    "h": 142,
+    "nativeW": 292,
+    "nativeH": 142,
+    "kind": "jpeg"
+  },
+  "hall-window-wuling": {
+    "src": "extra-ui/img/arena-hall/window-wuling.jpg",
+    "x": 56,
+    "y": 1082,
+    "w": 292,
+    "h": 142,
+    "nativeW": 292,
+    "nativeH": 142,
+    "kind": "jpeg"
+  },
+  "enhance-tab-fill": {
+    "src": "extra-ui/img/enhance/tab-fill.png",
+    "x": 28,
+    "y": 153,
+    "w": 664,
+    "h": 83,
+    "nativeW": 664,
+    "nativeH": 83,
+    "kind": "png"
+  },
+  "home-lintel-heal": {
+    "src": "extra-ui/img/home/00-lintel-heal-patch.png",
+    "x": 323,
+    "y": 1049,
+    "w": 52,
+    "h": 31,
+    "nativeW": 52,
+    "nativeH": 31,
+    "kind": "png"
+  },
+  "home-duel-plaque-shell": {
+    "src": "extra-ui/img/home/10-plaque-shell-lunjian.png",
+    "x": 298,
+    "y": 1047,
+    "w": 102,
+    "h": 49,
+    "nativeW": 102,
+    "nativeH": 49,
+    "kind": "png"
+  },
+  "home-text-lunjian": {
+    "src": "extra-ui/img/home/20-text-lunjian.png",
+    "x": 326,
+    "y": 1056,
+    "w": 46,
+    "h": 26,
+    "nativeW": 46,
+    "nativeH": 26,
+    "kind": "png"
+  },
+  "home-duel-eave": {
+    "src": "extra-ui/img/home/15-eave-occlusion.png",
+    "x": 288,
+    "y": 1042,
+    "w": 102,
+    "h": 19,
+    "nativeW": 102,
+    "nativeH": 19,
+    "kind": "png"
+  },
+  "duel-well-frame": {
+    "src": "extra-ui/img/duel-r4/well-frame-688x892.png",
+    "x": 0,
+    "y": 0,
+    "w": 688,
+    "h": 892,
+    "nativeW": 688,
+    "nativeH": 892,
+    "kind": "png"
+  },
+  "duel-seek-scene": {
+    "src": "extra-ui/img/duel-r4/seek-well-scene-652x830.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 652,
+    "h": 830,
+    "nativeW": 652,
+    "nativeH": 830,
+    "kind": "jpeg"
+  },
+  "duel-btn-seek": {
+    "src": "extra-ui/img/duel-r4/btn-seek-empty-592x100.png",
+    "x": 0,
+    "y": 0,
+    "w": 592,
+    "h": 100,
+    "nativeW": 592,
+    "nativeH": 100,
+    "kind": "png"
+  },
+  "duel-picture-frame": {
+    "src": "extra-ui/img/duel-r4/picture-frame-636x400.png",
+    "x": 0,
+    "y": 0,
+    "w": 636,
+    "h": 400,
+    "nativeW": 636,
+    "nativeH": 400,
+    "kind": "png"
+  },
+  "duel-reveal-luoxia": {
+    "src": "extra-ui/img/duel-r4/reveal-luoxia-fit-636x400.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 636,
+    "h": 400,
+    "nativeW": 636,
+    "nativeH": 400,
+    "kind": "jpeg"
+  },
+  "duel-reveal-floor": {
+    "src": "extra-ui/img/duel-r4/reveal-well-floor.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 652,
+    "h": 424,
+    "nativeW": 652,
+    "nativeH": 424,
+    "kind": "jpeg"
+  },
+  "duel-reveal-paper": {
+    "src": "extra-ui/img/duel-r4/paper-panel-636x312.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 636,
+    "h": 312,
+    "nativeW": 636,
+    "nativeH": 312,
+    "kind": "jpeg"
+  },
+  "duel-plaque-sect": {
+    "src": "extra-ui/img/duel-r4/plaque-sect-empty-360x58.png",
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 58,
+    "nativeW": 360,
+    "nativeH": 58,
+    "kind": "png"
+  },
+  "duel-seal-sim": {
+    "src": "extra-ui/img/duel-r4/seal-sim-sect-96.png",
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 96,
+    "nativeW": 96,
+    "nativeH": 96,
+    "kind": "png"
+  },
+  "duel-btn-challenge": {
+    "src": "extra-ui/img/duel-r4/btn-primary-empty-280x70.png",
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 70,
+    "nativeW": 280,
+    "nativeH": 70,
+    "kind": "png"
+  },
+  "duel-btn-return": {
+    "src": "extra-ui/img/duel-r4/btn-secondary-empty-200x62.png",
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 62,
+    "nativeW": 200,
+    "nativeH": 62,
+    "kind": "png"
+  },
+  "duel-icon-lingshi": {
+    "src": "extra-ui/img/duel-r4/icon-lingshi.png",
+    "x": 0,
+    "y": 0,
+    "w": 102,
+    "h": 90,
+    "nativeW": 102,
+    "nativeH": 90,
+    "kind": "png"
+  },
+  "duel-icon-scroll": {
+    "src": "extra-ui/img/duel-r4/icon-gongfa-canjuan.png",
+    "x": 0,
+    "y": 0,
+    "w": 256,
+    "h": 137,
+    "nativeW": 256,
+    "nativeH": 137,
+    "kind": "png"
+  },
+  "duel-icon-points": {
+    "src": "extra-ui/img/duel-r4/icon-lunjian-jifen.png",
+    "x": 0,
+    "y": 0,
+    "w": 136,
+    "h": 198,
+    "nativeW": 136,
+    "nativeH": 198,
+    "kind": "png"
+  },
+  "duel-settle-bg": {
+    "src": "extra-ui/img/duel-r4/settle-bg.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280,
+    "nativeW": 720,
+    "nativeH": 1280,
+    "kind": "jpeg"
+  },
+  "duel-settle-paper": {
+    "src": "extra-ui/img/duel-r4/settle-paper.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 504,
+    "h": 602,
+    "nativeW": 504,
+    "nativeH": 602,
+    "kind": "jpeg"
+  },
+  "duel-settle-title": {
+    "src": "extra-ui/img/duel-r4/plaque-settle-title-empty.png",
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 134,
+    "nativeW": 580,
+    "nativeH": 134,
+    "kind": "png"
+  },
+  "duel-settle-lose-fill": {
+    "src": "extra-ui/img/duel-r4/settle-lose-fill.png",
+    "x": 0,
+    "y": 0,
+    "w": 331,
+    "h": 112,
+    "nativeW": 331,
+    "nativeH": 112,
+    "kind": "png"
+  },
+  "duel-btn-again": {
+    "src": "extra-ui/img/duel-r4/btn-again-empty-220x66.png",
+    "x": 0,
+    "y": 0,
+    "w": 220,
+    "h": 66,
+    "nativeW": 220,
+    "nativeH": 66,
+    "kind": "png"
+  },
+  "duel-type-seek": {
+    "src": "extra-ui/img/duel-r4/type/duel-type-seek.png",
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 47,
+    "nativeW": 176,
+    "nativeH": 47,
+    "kind": "png"
+  },
+  "duel-type-wait": {
+    "src": "extra-ui/img/duel-r4/type/duel-type-wait.png",
+    "x": 0,
+    "y": 0,
+    "w": 256,
+    "h": 44,
+    "nativeW": 256,
+    "nativeH": 44,
+    "kind": "png"
+  },
+  "duel-type-challenge": {
+    "src": "extra-ui/img/duel-r4/type/duel-type-challenge.png",
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 39,
+    "nativeW": 80,
+    "nativeH": 39,
+    "kind": "png"
+  },
+  "duel-type-reveal-back": {
+    "src": "extra-ui/img/duel-r4/type/duel-type-reveal-back.png",
+    "x": 0,
+    "y": 0,
+    "w": 62,
+    "h": 29,
+    "nativeW": 62,
+    "nativeH": 29,
+    "kind": "png"
+  },
+  "duel-type-win-title": {
+    "src": "extra-ui/img/duel-r4/type/duel-type-win-title.png",
+    "x": 0,
+    "y": 0,
+    "w": 250,
+    "h": 62,
+    "nativeW": 250,
+    "nativeH": 62,
+    "kind": "png"
+  },
+  "duel-type-lose-title": {
+    "src": "extra-ui/img/duel-r4/type/duel-type-lose-title.png",
+    "x": 0,
+    "y": 0,
+    "w": 250,
+    "h": 62,
+    "nativeW": 250,
+    "nativeH": 62,
+    "kind": "png"
+  },
+  "duel-type-again": {
+    "src": "extra-ui/img/duel-r4/type/duel-type-again.png",
+    "x": 0,
+    "y": 0,
+    "w": 78,
+    "h": 40,
+    "nativeW": 78,
+    "nativeH": 40,
+    "kind": "png"
+  },
+  "duel-type-lose-back": {
+    "src": "extra-ui/img/duel-r4/type/duel-type-lose-back.png",
+    "x": 0,
+    "y": 0,
+    "w": 66,
+    "h": 30,
+    "nativeW": 66,
+    "nativeH": 30,
+    "kind": "png"
+  },
+  "duel-settle-confirm": {
+    "src": "extra-ui/img/duel-r4/settle-confirm-plaque.png",
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 132,
+    "nativeW": 320,
+    "nativeH": 132,
+    "kind": "png"
+  },
+  "brk-popup-shell": {
+    "src": "extra-ui/img/popups/popup-breakthrough-empty.png",
+    "x": 50,
+    "y": 331,
+    "w": 620,
+    "h": 618,
+    "nativeW": 620,
+    "nativeH": 618,
+    "kind": "png"
+  },
+  "brk-btn-cancel-empty": {
+    "src": "extra-ui/img/popups/btn-cancel-empty-brk.png",
+    "x": 128,
+    "y": 829,
+    "w": 216,
+    "h": 80,
+    "nativeW": 216,
+    "nativeH": 80,
+    "kind": "png"
+  },
+  "brk-btn-confirm-empty": {
+    "src": "extra-ui/img/popups/btn-confirm-empty.png",
+    "x": 376,
+    "y": 829,
+    "w": 216,
+    "h": 80,
+    "nativeW": 216,
+    "nativeH": 80,
+    "kind": "png"
+  }
+}
